@@ -1,0 +1,10 @@
+# LLMs
+## Pretraining
+- 2025.09
+  - Reinforcement Learningを事前学習に活用する研究が出てきました
+  - Small Language Models (SLMs)において、MambaやRNNをベースとしたモデルなどのKV Cacheに依存しないモデルがたくさん出てきました
+
+## {Post/Mid}Training
+- 2025.09
+  - RLにおいて、ロールアウトに利用するサンプルの難易度を調整することでサンプル効率を向上させる研究が増えてきた気がします
+    - サンプル効率を上げるだけではなく上界を突破する、といった話も見受けられる気がします
