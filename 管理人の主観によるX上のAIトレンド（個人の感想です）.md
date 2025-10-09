@@ -5,7 +5,7 @@
     - [[Dong+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
     - [[Li+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
     - [[Hatamizadeh+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
-  - Small Language Models (SLMs)において、MambaやRNNをベースとしたモデルなどのKV Cacheに依存しないモデルがたくさん出てきました
+  - Small Language Models (SLMs)において、MambaやRNNをベースとしたモデルが多く出てきました
     - [[LFM2, LiquidAI'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2999)
     - [[Jamba Reasoning 3B, AI21Labs'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3180)
 ## {Post/Mid}Training
