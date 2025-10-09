@@ -1,7 +1,7 @@
 # LLMs
 ## Pretraining
 - 2025.09
-  - Reinforcement Learningを事前学習に活用する研究が出てきました #2031
+  - Reinforcement Learningを事前学習に活用する研究が出てきました [Dong+, arXiv'25](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)[Li+, arXiv'25](https://github.com/AkihikoWatanabe/paper_notes/issues/2968) [Hatamizadeh+, arXiv'25](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
   - Small Language Models (SLMs)において、MambaやRNNをベースとしたモデルなどのKV Cacheに依存しないモデルがたくさん出てきました
 
 ## {Post/Mid}Training
