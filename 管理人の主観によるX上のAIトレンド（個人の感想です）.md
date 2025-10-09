@@ -1,7 +1,7 @@
 # LLMs
 ## Pretraining
 - 2025.09
-  - Reinforcement Learningを事前学習に活用する研究が出てきました
+  - Reinforcement Learningを事前学習に活用する研究が出てきました #2031
   - Small Language Models (SLMs)において、MambaやRNNをベースとしたモデルなどのKV Cacheに依存しないモデルがたくさん出てきました
 
 ## {Post/Mid}Training
