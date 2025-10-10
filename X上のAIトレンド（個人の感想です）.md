@@ -33,7 +33,6 @@
     - [[Liquid Nanos, LiquidAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2998)
     - [[Qwen3-LiveTranslate, Qwen Team, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2948)
     - [[Hunyuan-MT-7B, Tencent, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2634)
-    - 
 ## Architecture
 ### Attention
 - 2025.09
