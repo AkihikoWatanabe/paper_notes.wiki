@@ -19,6 +19,10 @@
     - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
 
+## LLMAgent
+- 2025.09
+  - `Long-horizon task` に対して高い性能が出るようにする研究が増えてきた気がします
+
 ## Small Language Models
 - 2025.09
   - Small Language Models (SLMs)において、`MambaやRNNをベースとしたモデル` が多く出てきました
