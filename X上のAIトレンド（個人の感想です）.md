@@ -20,6 +20,7 @@
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
 
 ## Small Language Models
+- 2025.09
   - Small Language Models (SLMs)において、`MambaやRNNをベースとしたモデル` が多く出てきました
     - [[Ren+, arXiv'25, Microsoft, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2181)
     - [[Basant+, arXiv'25, NVIDIA, 2025.08]](https://github.com/AkihikoWatanabe/paper_notes/issues/2475)
