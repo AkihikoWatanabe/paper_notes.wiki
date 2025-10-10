@@ -2,12 +2,9 @@
 ## Pretraining
 - 2025.09
   - Reinforcement Learningを `事前学習に活用` する研究が多く出てきました
-    - [[Dong+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
-    - [[Li+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
-    - [[Hatamizadeh+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
-  - Small Language Models (SLMs)において、`MambaやRNNをベースとしたモデル` が多く出てきました
-    - [[LFM2, LiquidAI'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2999)
-    - [[Jamba Reasoning 3B, AI21Labs'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3180)
+    - [[Dong+, arXiv'25, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
+    - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
+    - [[Hatamizadeh+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
 ## {Post/Mid}Training
 - 2025.09
   - RLにおいて、ロールアウトに利用する `サンプルの難易度を調整` することでサンプル効率を向上させる研究が増えてきた気がします
@@ -20,6 +17,17 @@
     - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
 
+## Small Language Models
+  - Small Language Models (SLMs)において、`MambaやRNNをベースとしたモデル` が多く出てきました
+    - [[Ren+, arXiv'25, Microsoft, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2181)
+    - [[Basant+, arXiv'25, NVIDIA, 2025.08]](https://github.com/AkihikoWatanabe/paper_notes/issues/2475)
+    - [[LFM2, LiquidAI'25, ]](https://github.com/AkihikoWatanabe/paper_notes/issues/2999)
+    - [[LFM2-8B-A1B, LiquidAI'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3155)
+    - [[Jamba Reasoning 3B, AI21Labs'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3180)
+    - [[IBM Granite 4.0, IBM, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3072)
+  - `特定のタスクに特化した Small Language Model` が増えてきました
+    - [[Liquid Nanos, LiquidAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2998)
+  
 ## Architecture
 ### Attention
 - 2025.09
