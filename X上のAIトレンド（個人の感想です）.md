@@ -1,4 +1,4 @@
-**個人がXを観測した範囲での感想なので、間違いなく抜けや見落としがあります。ご容赦ください。**
+**個人がXを観測した範囲での感想なので、間違いなく抜けや見落としがあります。ご容赦ください!! 更新も不定期です!!**
 
 # LLMs
 ## Pretraining
@@ -28,8 +28,12 @@
     - [[Jamba Reasoning 3B, AI21Labs'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3180)
     - [[IBM Granite 4.0, IBM, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3072)
   - `特定のタスクに特化した Small Language Model` が増えてきました
+    - [[Sedd-X-Instruct-7B, ByteDance-Seed, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2252)
+    - [[PLaMo Translate, 今城+, PFN, Jxiv'25, 2025.08]](https://github.com/AkihikoWatanabe/paper_notes/issues/2517)
     - [[Liquid Nanos, LiquidAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2998)
-  
+    - [[Qwen3-LiveTranslate, Qwen Team, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2948)
+    - [[Hunyuan-MT-7B, Tencent, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2634)
+    - 
 ## Architecture
 ### Attention
 - 2025.09
