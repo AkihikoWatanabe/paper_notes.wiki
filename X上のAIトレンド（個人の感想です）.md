@@ -12,6 +12,13 @@
 - 2025.09
   - RLにおいて、ロールアウトに利用するサンプルの難易度を調整することでサンプル効率を向上させる研究が増えてきた気がします
     - サンプル効率を上げるだけではなく上界を突破する、といった話も見受けられる気がします
+  - Discreteな空間（トークン列）でReasoningさせるのではなく、Continuousな空間（Embedding Space）でReasoningさせるLatent Reasoning系の話が増えてきたように感じます
+    - [[Hao+, COLM'25, 2024.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/1586)
+    - [[Geiping+, arXiv'25. 2025.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/1753)
+    - Survey Paper: [[Zhu+, arXiv'25, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2176)
+    - [[Butt+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2961)
+    - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
+    - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
 
 ## Architecture
 ### Attention
