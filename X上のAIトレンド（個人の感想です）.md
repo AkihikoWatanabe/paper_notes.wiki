@@ -7,7 +7,7 @@
     - [[Dong+, arXiv'25, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
     - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
     - [[Hatamizadeh+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
-## {Post/Mid}Training
+## {Post, Mid}Training
 - 2025.09
   - RLにおいて、ロールアウトに利用する `サンプルの難易度を調整` することでサンプル効率を向上させる研究が増えてきた気がします
     - サンプル効率を上げるだけではなく上界を突破する、といった話も見受けられる気がします
