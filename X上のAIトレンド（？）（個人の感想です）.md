@@ -20,6 +20,8 @@
     - [[Butt+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2961)
     - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
+    - [[Koishekenov+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3269)
+    - [[Alexia Jolicoeur-Martineau, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3189)
 - 2025.10
   - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析し、Scaling Lawsを導く研究が出ました
     - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
@@ -76,11 +78,13 @@
 
 ### Model
 - 2025.10
-  - Recursiveなアーキテクチャを扱う話が増えてきたように感じます
+  - Recursiveなアーキテクチャを扱う話が増えてきたように感じます (`Latent Reasoning`系のモデルが多いです)
+    - [[]]
+    - [[Zhang+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3285)
 
 ### Diffusion Model
 - 2025.10
-  - dLLMにおいて高速なinferenceが可能な初めてのOpenSourceフレームワークが登場しました [[Ma+, arXiv'25, inclusinoAI 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3248)
+  - dLLMにおいて高速なinferenceが可能な初めてのOpenSourceフレームワークが登場しました [[Ma+, arXiv'25, inclusionAI 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3248)
 
 # VLMs
 ## training
