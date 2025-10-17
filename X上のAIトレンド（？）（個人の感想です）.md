@@ -97,8 +97,9 @@
 - 2025.10
   - ViTに基づくVisionEncoder/Decoderが登場しました [[Zheng+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3258)
 
-# Video Diffusion Models
+# VDMs
+- 2025.06
+  - Self-Forcing と呼ばれる学習-推論時のcontextのgapを埋める学習方法により動画生成のConsistencyが向上したようです [[Huang+, NeurIPS'25, 2025.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/2870)
 - 2025.09
   - H100 1基でリアルタイム（ストリーミング形式）で長編動画（240秒程度）の動画をインタラクティブに生成することができるようになったようです [[デモ]](https://nvlabs.github.io/LongLive/) [[Yang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3291)
     - インタラクティブというのは、すなわち「動画のストリーミングの途中で、テキストで追加の指示を出して生成される内容を変えられる」という意味です
-    - 上記研究は Self-Forcing と呼ばれる学習-推論時のcontextのgapを埋める学習方法を採用しています [[Huang+, NeurIPS'25, 2025.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/2870)
