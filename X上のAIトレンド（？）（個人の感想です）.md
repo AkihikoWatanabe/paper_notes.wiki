@@ -78,8 +78,9 @@
 
 ### Model
 - 2025.10
-  - Recursiveなアーキテクチャを扱う話が増えてきたように感じます (`Latent Reasoning`系のモデルが多いです)
-    - [[]]
+  - Recursiveなアーキテクチャを扱う話が増えてきたように感じます
+    - [[Koishekenov+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3269)
+    - [[Alexia Jolicoeur-Martineau, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3189)
     - [[Zhang+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3285)
 
 ### Diffusion Model
