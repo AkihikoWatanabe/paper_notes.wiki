@@ -48,6 +48,10 @@
   - （合成データを作成することで） `Long-horizon task` に対して高い性能が出るようにする研究が増えてきた気がします
     - [[Motwani+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3190)
 
+## Test Time Scaling
+- 2025.10
+  - Parallel Scalingにおいて多様性を高めることで効率を高めようという研究が増えてきた気がします
+
 ## Test Time Learning
 - 2025.10
   - 外部メモリに過去の経験を蓄積することでモデルの内部パラメータを更新せずに性能を向上させる `Test Time Learning` という（新しい？）パラダイムが登場しました
@@ -75,10 +79,6 @@
     - [[Liquid Nanos, LiquidAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2998)
     - [[Qwen3-LiveTranslate, Qwen Team, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2948)
     - [[Hunyuan-MT-7B, Tencent, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2634)
-
-## Test Time Scaling
-- 2025.10
-  - Parallel Scalingにおいて多様性を高めることで効率を高めようという研究が増えてきた気がします
 
 ## Architecture
 ### Attention
