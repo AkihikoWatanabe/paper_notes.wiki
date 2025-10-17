@@ -45,7 +45,16 @@
   
 ## LLMAgent
 - 2025.09
-  - `Long-horizon task` に対して高い性能が出るようにする研究が増えてきた気がします
+  - （合成データを作成することで） `Long-horizon task` に対して高い性能が出るようにする研究が増えてきた気がします
+    - [[Motwani+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3190)
+
+## Test Time Learning
+- 2025.10
+  - 外部メモリに過去の経験を蓄積することでモデルの内部パラメータを更新せずに性能を向上させる `Test Time Learning` という（新しい？）パラダイムが登場しました
+    - [[Ouyang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3041)
+      - `Test Time Learning`という呼称は本研究で提唱されているように見えます
+    - [[Ho+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3236)
+    - [[Cai+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3290)
 
 ### Memory
 - 2025.10
