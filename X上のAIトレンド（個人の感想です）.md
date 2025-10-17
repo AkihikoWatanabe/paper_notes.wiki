@@ -7,7 +7,9 @@
     - [[Dong+, arXiv'25, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
     - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
     - [[Hatamizadeh+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
+
 ## {Post, Mid}Training
+### Reinforcement Learning
 - 2025.09
   - RLにおいて、ロールアウトに利用する `サンプルの難易度を調整` することでサンプル効率を向上させる研究が増えてきた気がします
     - サンプル効率を上げるだけではなく上界を突破する、といった話も見受けられる気がします
@@ -18,6 +20,15 @@
     - [[Butt+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2961)
     - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
+- 2025.10
+  - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析する研究が出てきました
+    - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
+
+## Personalization
+  - ユーザの多様なクエリに対してLLMが適切な応答を返せるような取り組みが増えてきたように感じます 
+    - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3273)
+    - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3273)
+    - [[Dou+, arXiv'25, 2025.10]]()
 
 ## LLMAgent
 - 2025.09
@@ -38,7 +49,13 @@
     - [[Liquid Nanos, LiquidAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2998)
     - [[Qwen3-LiveTranslate, Qwen Team, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2948)
     - [[Hunyuan-MT-7B, Tencent, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2634)
+
 ## Architecture
 ### Attention
 - 2025.09
   - Sparse Attentionの話が増えてきたように感じます
+
+# VLMs
+## Streaming
+- 2025.10
+  - ビデオストリームをリアルタイムなlatencyで理解できる枠組みが登場しました [[Xu+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3270)
