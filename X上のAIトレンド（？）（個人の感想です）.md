@@ -52,7 +52,7 @@
 - 2025.10
   - 外部メモリに過去の経験を蓄積することでモデルの内部パラメータを更新せずに性能を向上させる `Test Time Learning` という（新しい？）パラダイムが登場しました
     - [[Ouyang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3041)
-      - `Test Time Learning`という呼称は本研究で提唱されているように見えます
+      - `Test Time Learning`という呼称は本研究で提唱されているように感じます
     - [[Ho+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3236)
     - [[Cai+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3290)
 
