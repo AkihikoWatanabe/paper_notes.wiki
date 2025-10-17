@@ -21,18 +21,31 @@
     - [[Wei+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3031)
     - [[Liu+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3091)
 - 2025.10
-  - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析する研究が出てきました
+  - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析し、Scaling Lawsを導く研究が出ました
     - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
 
-## Personalization
-  - ユーザの多様なクエリに対してLLMが適切な応答を返せるような取り組みが増えてきたように感じます 
-    - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3273)
-    - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3273)
-    - [[Dou+, arXiv'25, 2025.10]]()
+## User-focused Generation / Evaluation
+- 2025.10
+  - ユーザの多様なinputに対してLLMが適切な応答を返せる/評価できるような取り組みが増えてきたように感じます 
+    - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3082)
+    - [[Dou+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3273)
+    - [[Okite+, EMNLP'25 Findings, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3018)
+    - [[Sorensen+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3247)
 
+## SSMs
+  - Mamba3がopenreviewに投稿されました [[Mamba3, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3246)
+
+## Coding
+  - User Preferenceを考慮した生成/評価をしたいね、という話がでてきたように感じます
+    - [[Zhuo+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3242)
+  
 ## LLMAgent
 - 2025.09
   - `Long-horizon task` に対して高い性能が出るようにする研究が増えてきた気がします
+
+### Memory
+- 2025.10
+  - メモリをうまく扱おうという話が増えてきたように感じます
 
 ## Small Language Models
 - 2025.09
@@ -50,12 +63,33 @@
     - [[Qwen3-LiveTranslate, Qwen Team, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2948)
     - [[Hunyuan-MT-7B, Tencent, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2634)
 
+## Test Time Scaling
+- 2025.10
+  - Parallel Scalingにおいて多様性を高めることで効率を高めようという研究が増えてきた気がします
+
 ## Architecture
 ### Attention
 - 2025.09
   - Sparse Attentionの話が増えてきたように感じます
 
+### Model
+- 2025.10
+  - Recursiveなアーキテクチャを扱う話が増えてきたように感じます
+
+### Diffusion Model
+- 2025.10
+  - dLLMにおいて高速なinferenceが可能な初めてのOpenSourceフレームワークが登場しました [[Ma+, arXiv'25, inclusinoAI 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3248)
+
 # VLMs
+## training
+- 2025.10
+  - 画像-テキストのペアデータではなく、ラベル無しデータでスケールな学習を実施する手法が増えてきた気がします
+    - [[Wang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3241)
+    - 
+
 ## Streaming
 - 2025.10
   - ビデオストリームをリアルタイムなlatencyで理解できる枠組みが登場しました [[Xu+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3270)
+## Vision Encoder/Decoders
+- 2025.10
+  - ViTに基づくVisionEncoder/Decoderが登場しました [[Zheng+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3258)
