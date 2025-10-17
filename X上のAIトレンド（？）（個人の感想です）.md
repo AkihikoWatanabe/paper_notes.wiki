@@ -85,7 +85,7 @@
 
 ### Diffusion Model
 - 2025.10
-  - dLLMにおいて高速なinferenceが可能な初めてのOpenSourceフレームワークが登場しました [[Ma+, arXiv'25, inclusionAI 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3248)
+  - dLLMにおいて高速なinferenceが可能な（初めての？）OpenSourceフレームワークが登場しました [[Ma+, arXiv'25, inclusionAI 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3248)
 
 # VLMs
 ## training
