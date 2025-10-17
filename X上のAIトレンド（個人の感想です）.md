@@ -33,9 +33,11 @@
     - [[Sorensen+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3247)
 
 ## SSMs
+- 2025.10
   - Mamba3がopenreviewに投稿されました [[Mamba3, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3246)
 
 ## Coding
+- 2025.10
   - User Preferenceを考慮した生成/評価をしたいね、という話がでてきたように感じます
     - [[Zhuo+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3242)
   
@@ -90,6 +92,7 @@
 ## Streaming
 - 2025.10
   - ビデオストリームをリアルタイムなlatencyで理解できる枠組みが登場しました [[Xu+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3270)
+
 ## Vision Encoder/Decoders
 - 2025.10
   - ViTに基づくVisionEncoder/Decoderが登場しました [[Zheng+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3258)
