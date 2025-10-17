@@ -99,6 +99,6 @@
 
 # Video Diffusion Models
 - 2025.09
-  - H100 1基でリアルタイム（ストリーミング形式）で長編動画[（240秒程度）の動画を生成することができるようになった](https://nvlabs.github.io/LongLive/)ようです
+  - H100 1基で [リアルタイム（ストリーミング形式）で長編動画（240秒程度）の動画を生成することができるようになった](https://nvlabs.github.io/LongLive/)ようです
     - [[Yang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3291)
     - 上記研究は Self-Forcing と呼ばれる学習-推論時のcontextのgapを埋める学習方法を採用しています [[Huang+, NeurIPS'25, 2025.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/2870)
