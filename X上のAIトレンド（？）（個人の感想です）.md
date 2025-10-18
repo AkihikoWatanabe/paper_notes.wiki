@@ -29,7 +29,7 @@
 ## Evaluation
 ### Real-World Tasks
 - 2025.10
-  - LLMの性能が実世界の実務タスクで評価されています
+  - LLMの性能が実世界の実務タスクで評価されており、個々のベンチマークでは分かりづらい指数関数的な成長が続いていることが明らかになっています
     - [[Measuring AI Ability to Complete Long Tasks, METR, 2025.03]](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/), [[Kwa+, arXiv'25, 2025.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/1842)
     - [[Patwardhan+, OpenAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3027), [[Patwardhan+, arXiv'25, OpenAI, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3187)
 
