@@ -27,6 +27,7 @@
     - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
   - `Reasoningのトークン効率をあげる`話が増えてきた気がします
     - [[Aghajohari+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3191)
+    - （後で追記）
 
 ## Evaluation
 ### Real-World Tasks
