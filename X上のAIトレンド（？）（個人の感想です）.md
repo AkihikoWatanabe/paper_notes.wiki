@@ -26,7 +26,14 @@
   - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析し、Scaling Lawsを導く研究が出ました
     - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
 
-## User-focused Generation / Evaluation
+## Evaluation
+### Real-World Tasks
+- 2025.10
+  - LLMの性能が実世界の実務タスクで評価されています
+    - [[Measuring AI Ability to Complete Long Tasks, METR, 2025.03]][[Kwa+, arXiv'25, 2025.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/1842)
+    - [[Patwardhan+, OpenAI, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3027), [[Patwardhan+, arXiv'25, OpenAI, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3187)
+
+### User-focused Generation / Evaluation
 - 2025.10
   - ユーザの多様なinputに対してLLMが適切な応答を返せる/評価できるような取り組みが増えてきたように感じます 
     - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3082)
