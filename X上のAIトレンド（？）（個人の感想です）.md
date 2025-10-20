@@ -23,6 +23,7 @@
     - [[Koishekenov+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3269)
     - [[Alexia Jolicoeur-Martineau, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3189)
     - [[Kang+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3313)
+    - [[Ye+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3314)
 - 2025.10
   - 様々なRLによるmid-training手法が提案されてきましたが、結局どれが一番良いのか？というのを分析し、Scaling Lawsを導く研究が出ました
     - [[Khatri+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3282)
