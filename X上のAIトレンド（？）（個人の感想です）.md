@@ -30,6 +30,7 @@
   - `Reasoningのトークン効率をあげる`話が増えてきた気がします
     - [[Aghajohari+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3191)
     - （後で追記）
+  - RLにおいて `エントロピーを制御`　することで安定性を向上させましょうという研究が増えてきた気がします
 
 ## Evaluation
 ### Real-World Tasks
