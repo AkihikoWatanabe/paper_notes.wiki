@@ -131,3 +131,10 @@
 - 2025.09
   - H100 1基でリアルタイム（ストリーミング形式）で長編動画（240秒程度）の動画をインタラクティブに生成することができるようになったようです [[デモ]](https://nvlabs.github.io/LongLive/) [[Yang+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3291)
     - インタラクティブというのは、すなわち「動画のストリーミングの途中で、テキストで追加の指示を出して生成される内容を変えられる」という意味です
+
+# Applications
+- 2025.10
+  - `特定のドメインに特化したLLM` を用いたサービス展開が増えてきたように感じます（元々あるとは思いますが）
+    - [[Advancing Claude for Financial Services, Anthropic, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3473)
+    - [[PLaMo翻訳, PFN, 2025.09]](https://www.preferred.jp/ja/news/pr20250930/) [[PLaMo Translate: 翻訳特化大規模言語モデルの開発, ,今城+, PFN,  Jxiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2517)
+    - [[How we are building the personal health coach, Patel+, Google, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3483)
