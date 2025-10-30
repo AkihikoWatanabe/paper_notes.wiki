@@ -134,7 +134,7 @@
 
 # Applications
 - 2025.10
-  - `特定のドメインに特化したLLM` を用いたサービス展開が増えてきたように感じます（元々あるとは思いますが）
+  - `特定のドメインに特化したLLM` を用いたサービス展開が基盤モデルを開発する企業の間で増えてきたように感じます（元々あるとは思いますが）
     - [[Advancing Claude for Financial Services, Anthropic, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3473)
     - [[PLaMo翻訳, PFN, 2025.09]](https://www.preferred.jp/ja/news/pr20250930/) [[PLaMo Translate: 翻訳特化大規模言語モデルの開発, ,今城+, PFN,  Jxiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2517)
     - [[How we are building the personal health coach, Patel+, Google, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3483)
