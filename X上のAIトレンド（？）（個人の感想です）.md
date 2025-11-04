@@ -39,6 +39,9 @@
     - [[Aghajohari+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3191)
     - （後で追記）
   - RLにおいて `エントロピーを制御`　することで安定性を向上させましょうという研究が増えてきた気がします
+  - RLの学習-推論のミスマッチによって学習が不安定・非効率になる（=オンポリシーの手法なのに実質オフポリシーデータで学習していることになる）問題がRL学習時にFP16を利用するだけで（アルゴリズムの枠を超えて）改善することが示されたようです
+    - [[Penghui Qi+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3532)
+    - RLにおける学習-推論のミスマッチはこちらのブログにまとまっています [Yao+, 2025.08](https://github.com/AkihikoWatanabe/paper_notes/issues/2552)
 
 ## Evaluation
 ### Real-World Tasks
