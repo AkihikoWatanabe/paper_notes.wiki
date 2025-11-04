@@ -9,6 +9,12 @@
     - [[Hatamizadeh+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
 - 2025.10
   - （おそらく事前学習データ枯渇, 事後学習の計算リソースの増大を受けて）transformerのアーキテクチャや事前学習の目的関数を改良する研究が増えてきたように感じます
+    - [[Shao+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3559)
+      - AutoEncoderでKトークンを潜在ベクトルzに圧縮しzをAutoregressiveModelで予測する
+    - [[Jie Zhu+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3514)
+      - decoder-only transformerに再帰ループを入れる（いわゆる [Looped Transformer, Liu Yang+, ICLR'24](https://github.com/AkihikoWatanabe/paper_notes/issues/2611)）
+    - [[Divyat Mahajan+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/3299)
+      - 逆方向言語モデルを学習しそのhidden stateを教師信号とし（順方向言語モデルの別ヘッドを通じて得られたhidden stateと）L2 lossで学習する
 
 ## {Post, Mid}Training
 ### Reinforcement Learning
