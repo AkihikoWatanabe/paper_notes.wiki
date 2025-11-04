@@ -7,6 +7,8 @@
     - [[Dong+, arXiv'25, 2025.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/2031)
     - [[Li+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/2968)
     - [[Hatamizadeh+, arXiv'25, 2025.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/3054)
+- 2025.10
+  - （おそらく事前学習データ枯渇, 事後学習の計算リソースの増大を受けて）transformerのアーキテクチャや事前学習の目的関数を改良する研究が増えてきたように感じます
 
 ## {Post, Mid}Training
 ### Reinforcement Learning
