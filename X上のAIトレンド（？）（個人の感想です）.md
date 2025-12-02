@@ -2,7 +2,7 @@
 
 # News
 - 2025.11
-  - 2025.11.19: Gemini 3 Proが発表され、多くのベンチマークでGPT-5.1を上回る性能を示しました。ベンチマークのスコアでここまで広範な範囲でGPTが追い抜かれるのは初めてな気がしており、一つの転換点のように感じます。nano banana proのベンチマーク上のスコアもgpt-imageを凌駕しており、LLM/VLM/画像生成などの分野でGoogleがベンチマーク上のトップランナーになったように見えます。
+  - 2025.11.19: Gemini 3 Proが発表され、多くのベンチマークでGPT-5.1を上回る性能を示しました。ベンチマークのスコアでここまで広範な範囲でGPTが追い抜かれるのは初めてな気がしており、一つの転換点のように感じます。nano banana proのベンチマーク上のスコアもgpt-imageを凌駕しており、LLM/VLM/画像生成などの分野でGoogleがベンチマーク上ではトップランナーになったように見えます。
     - [[Gemini 3 による知性の新時代, Google, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3725)
     - [[Introducing Nano Banana Pro, Google, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3774)
 - 2025.12
