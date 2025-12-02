@@ -2,11 +2,13 @@
 
 # News
 - 2025.11
-  - 2025.11.19: Gemini 3 Proが発表され、多くのベンチマークでGPT-5.1を上回る性能を示しました。ベンチマークのスコアでここまで広範な範囲でGPTが追い抜かれるのは初めてな気がしており、一つの転換点のように感じます。nano banana proのベンチマーク上のスコアもgpt-imageを凌駕しており、LLM/VLM/画像生成などの分野でGoogleがベンチマーク上ではトップランナーになったように見えます。
+  - Gemini 3 Proが発表され、多くのベンチマークでGPT-5.1を上回る性能を示しました。ベンチマークのスコアでここまで広範な範囲でGPTが追い抜かれるのは初めてな気がしており、一つの転換点のように感じます。nano banana proのベンチマーク上のスコアもgpt-imageを凌駕しており、LLM/VLM/画像生成などの分野でGoogleがベンチマーク上ではトップランナーになったように見えます。
     - [[Gemini 3 による知性の新時代, Google, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3725)
     - [[Introducing Nano Banana Pro, Google, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3774)
+  - Contrastive RLという設定において、ネットワークの層を深くしていくことで時点から性能が大きく改善し始めるいわゆる創発現象が観測されたようです。
+    - [[Wang+, NeurIPS'25 Best Paper Awards]](https://github.com/AkihikoWatanabe/paper_notes/issues/3859)
 - 2025.12
-  - 2025.12.01: DeepSeek-V3.2が公開され、数学やtooluseベンチマークにおいてGPT-5(high)と同等かそれ以上の性能を示しました。tooluseでは依然としてClaude 4.5 Sonnet, Gemini 3 Proよりもベンチマークスコア上では少し劣っているのと、GPT-5.1と比較がされていないのでなんとも言えないですが、Proprietary Modelに対してOpenWeightモデルがさらに性能で近づいたように見えます。
+  - DeepSeek-V3.2が公開され、数学やtooluseベンチマークにおいてGPT-5(high)と同等かそれ以上の性能を示しました。tooluseでは依然としてClaude 4.5 Sonnet, Gemini 3 Proよりもベンチマークスコア上では少し劣っているのと、GPT-5.1と比較がされていないのでなんとも言えないですが、Proprietary Modelに対してOpenWeightモデルがさらに性能で近づいたように見えます。
     - [[DeepSeek-AI, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3860)
 # LLMs
 ## Pretraining
