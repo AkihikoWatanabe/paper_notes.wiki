@@ -2,6 +2,10 @@
 
 # News
 - 2025.11
+  - （後で書く）
+    - [[Introducing SAM 3D: Powerful 3D Reconstruction for Physical World Images, Meta, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3755)
+  - （後で書く）
+    - [[Olmo 3: Charting a path through the model flow to lead open-source AI, Ai2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3766)
   - Kimi K2 Thinkingが公開され、codingやsoftware engineering系のベンチマークではGPT-5(high)やClaude Sonnet 4.5 (thinking) にやや劣るものの、深い推論や学術的な知識が求められるHumanity Last Exam, 高度なブラウジング能力が求められるBrowseCompなどのベンチマークで上回りました。
     - [[Humanity's Last Exam, Long Phan+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/1730)
     - [[BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents, Jason Wei+, arXiv'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2451)
