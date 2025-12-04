@@ -10,7 +10,8 @@
   - Contrastive RLという設定において、ネットワークの層を深くしていくことで時点から性能が大きく改善し始めるいわゆる創発現象が観測されたようです。
     - [[Wang+, NeurIPS'25 Best Paper Awards]](https://github.com/AkihikoWatanabe/paper_notes/issues/3859)
 - 2025.12
-  - DeepSeek-V3.2が公開され、数学やtooluseベンチマークにおいてGPT-5(high)と同等かそれ以上の性能を示しました。tooluseでは依然としてClaude 4.5 Sonnet, Gemini 3 Proよりもベンチマークスコア上では少し劣っているのと、GPT-5.1と比較がされていないのでなんとも言えないですが、Proprietary Modelに対してOpenWeightモデルがさらに性能で近づいたように見えます。
+  - Kimi K2 ThinkingやDeepSeek-V3.2が公開され、数学やtooluseベンチマークにおいてGPT-5(high)と同等かそれ以上の性能を示しました。tooluseでは依然としてClaude 4.5 Sonnet, Gemini 3 Proよりもベンチマークスコア上では少し劣っているのと、GPT-5.1と比較がされていないのでなんとも言えないですが、Proprietary Modelに対してOpenWeightモデルがさらに性能で近づいたように見えます。
+    - [[Introducing Kimi K2 Thinking, MoonshotAI, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3611)
     - [[DeepSeek-AI, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3860)
 # LLMs
 ## Pretraining
