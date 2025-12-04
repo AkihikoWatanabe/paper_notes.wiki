@@ -3,6 +3,10 @@
 # News
 - 2025.11
   - （後で書く）
+    - [[DR Tulu: An open, end-to-end training recipe for long-form deep research, AI2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3722)
+  - （後で書く）
+    - [[From shortcuts to sabotage: natural emergent misalignment from reward hacking, Anthropic, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3779)
+  - （後で書く）
     - [[Introducing SAM 3D: Powerful 3D Reconstruction for Physical World Images, Meta, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3755)
   - （後で書く）
     - [[Olmo 3: Charting a path through the model flow to lead open-source AI, Ai2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3766)
