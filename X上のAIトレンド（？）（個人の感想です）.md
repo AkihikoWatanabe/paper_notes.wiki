@@ -1,6 +1,8 @@
 **個人がXを観測した範囲での感想なので、間違いなく抜けや見落としがあります。ご容赦ください!! 更新も不定期です!!**
 
 # News
+- 2026.01
+  - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。
 - 2025.11
   - （後で書く）
     - [[DR Tulu: An open, end-to-end training recipe for long-form deep research, AI2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3722)
