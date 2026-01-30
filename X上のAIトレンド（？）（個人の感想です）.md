@@ -3,6 +3,7 @@
 # News
 - 2026.01
   - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。
+  - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
 - 2025.11
   - （後で書く）
     - [[DR Tulu: An open, end-to-end training recipe for long-form deep research, AI2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3722)
