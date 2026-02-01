@@ -10,6 +10,8 @@
   - Transformerアーキテクチャの改善をする研究が増えてきたように感じます。
   - VLMのSpatialUnderstandingに関する課題に注意が向けられるようになり、アーキテクチャの改善やベンチマークが増えてきたように感じます。
   - VLAに関するスケーリング則が見出され、Roboticsに関する大規模なデータを収集できる環境を整備する動きが見られます。
+  - 動くオブジェクト(Dynamic Object)に関するデータセットとベンチマークが公開され、現状のVLAの動的なオブジェクトに対するManipulationの限界が示されました。
+    - https://github.com/AkihikoWatanabe/paper_notes/issues/4356
 - 2025.11
   - （後で書く）
     - [[DR Tulu: An open, end-to-end training recipe for long-form deep research, AI2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3722)
