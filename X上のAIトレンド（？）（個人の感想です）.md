@@ -6,6 +6,10 @@
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
   - World Modelsに関する研究が加速してきたように感じます。
   - LLMをよりスパースにするための新たな方向性としてEmbeddingが模索され始めました。
+- 2026.12
+  - Transformerアーキテクチャの改善をする研究が増えてきたように感じます。
+  - VLMのSpatialUnderstandingに関する課題に注意が向けられるようになり、アーキテクチャの改善やベンチマークが増えてきたように感じます。
+  - VLAに関するスケーリング則が見出され、Roboticsに関する大規模なデータを収集できる環境を整備する動きが見られます。
 - 2025.11
   - （後で書く）
     - [[DR Tulu: An open, end-to-end training recipe for long-form deep research, AI2, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3722)
