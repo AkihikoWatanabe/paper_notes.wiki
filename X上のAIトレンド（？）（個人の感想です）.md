@@ -5,7 +5,7 @@
   - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
   - World Modelsに関する研究が加速してきたように感じます。
-  - LLMをよりスパースにするための新たな方向性としてEmbeddingが模索され始めました。
+  - LLMをよりスパースにするための新たな方向性としてEmbeddingが模索され始めました。要は「学習済みの記憶はTransformer内部の演算で毎回処理するのではなく、外部モジュールに置いておいて軽量な方法でlookupした方が安価でパラメータも効率的」という考え方のようです。
     - [[Scaling Embedding Layers in Language Models, Da Yu+, NeurIPS'25, 2025.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4366)
     - [[Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models, Xin Cheng+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4183)
     - [[STEM: Scaling Transformers with Embedding Modules, Ranajoy Sadhukhan+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4228)
