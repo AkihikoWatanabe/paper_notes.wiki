@@ -6,6 +6,13 @@
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
   - World Modelsに関する研究が加速してきたように感じます。
   - LLMをよりスパースにするための新たな方向性としてEmbeddingが模索され始めました。
+    - [[Scaling Embedding Layers in Language Models, Da Yu+, NeurIPS'25, 2025.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4366)
+    - [[Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models, Xin Cheng+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4183)
+    - [[STEM: Scaling Transformers with Embedding Modules, Ranajoy Sadhukhan+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4228)
+    - [[Scaling Embedding Outperforms Scaling Experts in Language Models, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4334)
+    - [[L$^3$: Large Lookup Layers, Albert Tseng+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4352)
+    - [[MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers, Ajay Jaiswal+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4381)
+    - [[JTok: On Token Embedding as another Axis of Scaling Law via Joint Token Self-modulation, Yebin Yang+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4383)
 - 2026.12
   - Transformerアーキテクチャの改善をする研究が増えてきたように感じます。
   - VLMのSpatialUnderstandingに関する課題に注意が向けられるようになり、アーキテクチャの改善やベンチマークが増えてきたように感じます。
