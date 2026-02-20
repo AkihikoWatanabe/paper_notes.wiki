@@ -3,6 +3,10 @@
 # News
 - 2026.02
   - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
+  - 物理学・数学・コンピュータサイエンスにおけるScientific Discoveryに関する研究においていくつかの動きがありました（後ほど追記）。
+    - First Proof
+    - Google
+    - ...
 - 2026.01
   - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
