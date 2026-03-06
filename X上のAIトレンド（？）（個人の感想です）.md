@@ -8,7 +8,7 @@
   - プライバシーに配慮した学習手法も提案されてきています。差分プライバシーの考え方を用いた学習手法や、データオーナー側がAdapter Weightを学習し提供するような手法が提案されているようです。
     - [[DP-RFT: Learning to Generate Synthetic Text via Differentially Private Reinforcement Fine-Tuning, Fangyuan Xu+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4513)
     - [[ENGRAM, EvolvingLMMs-Lab, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4513)
-    - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]]
+    - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2186)
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
   - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
