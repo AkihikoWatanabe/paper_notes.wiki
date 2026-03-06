@@ -2,6 +2,10 @@
 
 # News
 - 2026.03
+  - 事前学習段階でマルチモーダルな情報を活用することで、モダリティ間の交互作用によるgainを得る手法や世界モデルを目指す研究が増えてきました。
+    - [[Beyond Language Modeling: An Exploration of Multimodal Pretraining, Shengbang Tong+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4786)
+    - [[The Second Pre-training Paradigm, Jim Fan, X, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4415)
+    - [[World Action Models are Zero-shot Policies, Seonghyeon Ye+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4429)
   - プライバシーに配慮したLLM/AI Agentsクライアントを構築、利用する動きが見受けられます。
     - [[agent-vault, botiverse, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4766)
     - [[The Open Anonymity Project, The Open Anonymity Project, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4766)
