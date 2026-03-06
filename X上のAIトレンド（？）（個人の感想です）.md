@@ -2,7 +2,14 @@
 
 # News
 - 2026.03
-  - プライバシーに配慮したLLM/AI Agentsを構築、利用する動きが見受けられます。
+  - プライバシーに配慮したLLM/AI Agentsクライアントを構築、利用する動きが見受けられます。
+    - [[agent-vault, botiverse, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4766)
+    - [[The Open Anonymity Project, The Open Anonymity Project, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4766)
+  - プライバシーに配慮した学習手法も提案されてきています。差分プライバシーの考え方を用いた学習手法や、データオーナー側がAdapter Weightを学習し提供するような手法が提案されているようです。
+    - [[DP-RFT: Learning to Generate Synthetic Text via Differentially Private Reinforcement Fine-Tuning, Fangyuan Xu+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4513)
+    - [[ENGRAM, EvolvingLMMs-Lab, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4513)
+    - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]]
+    - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
   - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
   - 物理学・数学・コンピュータサイエンスにおけるScientific Discoveryに関する研究においていくつかの動きがありました（後ほど追記）。
