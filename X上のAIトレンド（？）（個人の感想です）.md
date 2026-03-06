@@ -8,7 +8,11 @@
     - [[Qwen3.5: Towards Native Multimodal Agents, Qwen Team, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4584)
     - [[The Second Pre-training Paradigm, Jim Fan, X, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4415)
     - [[World Action Models are Zero-shot Policies, Seonghyeon Ye+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4429)
+    - [[Kimi K2.5: Visual Agentic Intelligence, Kimi Team+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4316)
     - [[ERNIE 5.0 Technical Report, Haifeng Wang+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4449)
+    - [[STEP3-VL-10B Technical Report, Ailin Huang+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4235)
+    - [[TUNA: Taming Unified Visual Representations for Native Unified Multimodal Models, Zhiheng Liu+, arXiv'25, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3870)
+    - [[Next-Embedding Prediction Makes Strong Vision Learners, Sihan Xu+, arXiv'25, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/4012)
     - [[Ming-Omni: A Unified Multimodal Model for Perception and Generation, Inclusion AI+, arXiv'25, 2025.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/2300)
   - プライバシーに配慮したLLM/AI Agentsクライアントを構築、利用する動きが見受けられます。
     - [[agent-vault, botiverse, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4766)
