@@ -27,6 +27,8 @@
     - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2186)
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
+  - Agentの能力を独自に定義した指示やcontext, ツールで拡張するパッケージである `Agent Skills` に関して、実際のdownstreamタスクに与える影響を分析するための初めてのベンチマークがリリースされました。得られたtakeawayについては下記文献のIssueをご参照ください。
+    - [[SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks, Xiangyi Li+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4591)
   - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
   - 物理学・数学・コンピュータサイエンスにおけるScientific Discoveryに関する研究においていくつかの動きがありました（後ほど追記）。
     - First Proof
