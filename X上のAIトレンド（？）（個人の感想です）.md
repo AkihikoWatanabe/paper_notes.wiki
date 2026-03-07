@@ -2,7 +2,7 @@
 
 # News
 - 2026.03
-  - AI Agentの推論時において、デフォルトで全ての会話にContextとして付与される`AGENTS.md`に関して、その効果の分析や評価を実施する研究が増えてきました。
+  - AI Agentの推論時において、デフォルトで全ての会話にContextとして付与される`AGENTS.md`に関して、その効果の分析や評価を実施する研究が出てきました。
     - [[On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents, Jai Lal Lulla+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4775)
     - [[Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?, Thibaud Gloaguen+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4710)
     - [[Context Engineering for AI Agents in Open-Source Software, Seyedmoein Mohsenimofidi+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/4769)
