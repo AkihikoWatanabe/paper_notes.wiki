@@ -2,6 +2,7 @@
 
 # News
 - 2026.03
+  - 大規模な動画データセットの公開が増えてきました。
   - 事前学習中に検証データに対する性能を予測し、最適なDataMixtureを動的に見つけ調整する研究が増えてきたように感じます。
   - AI Agentの推論時において、デフォルトで全ての会話にContextとして付与される`AGENTS.md`に関して、その効果の分析や評価を実施する研究が出てきました。
     - [[On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents, Jai Lal Lulla+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4775)
