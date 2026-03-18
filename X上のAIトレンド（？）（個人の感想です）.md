@@ -11,8 +11,11 @@
     - [[EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing, Runjia Li+, arXiv'25, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/4916)
   - World Modelsを研究開発するためのスタートアップが増えてきました。アカデミアの方が主体(?)となっているケースが多いように感じます。
     - [[The Simulation Company, Simile, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4552)
+      - 2024年頃設立され、2026年3月に大型資金調達?
     - [[Interactive Intelligence from Human Xperience, Ropedia, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3974)
+      - 2025年12月頃（に大型資金調達）?
     - [[Towards Efficient World Models, Moonlake, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4827)
+      - 2025年10月頃（に大型資金調達）?
   - 事前学習中に検証データに対する性能を予測し、最適なDataMixtureを動的に見つけ調整する研究が増えてきたように感じます。
   - AI Agentの推論時において、デフォルトで全ての会話にContextとして付与される`AGENTS.md`に関して、その効果の分析や評価を実施する研究が出てきました。
     - [[On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents, Jai Lal Lulla+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4775)
