@@ -16,7 +16,7 @@
       - 2025年12月頃（に大型資金調達）?
     - [[Towards Efficient World Models, Moonlake, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4827)
       - 2025年10月頃（に大型資金調達）?
-  - 与えられた計算コストやモデルサイズの元、効果的なDataMixtureを効率的に推定する研究が増えてきたように感じます。古くからはルールベースやStrong LLMによってData Filteringを事前に実施し学習、その後個々の学習データを学習データに加えた時の効用（influence score）を推定しデータを選択するような方法が提案されてきたようですが、これらの手法は多様性に乏しく、計算コストが高いということで、より計算効率が高く学習に寄与するDataを選択する方法が模索されているようです。
+  - 与えられた計算コストやモデルサイズの元、効果的なDataMixtureを効率的に推定する研究が増えてきたように感じます。古くからはルールベースやStrong LLMによってData Filteringを事前に実施し学習、その後個々の学習データを学習データに加えた時の効用（influence score）を推定しデータを選択するような方法が提案されてきたようですが、これらの手法は多様性に乏しく、計算コストが高いということで、より計算効率が高く学習に寄与するDataを事前に、あるいは学習中に動的に選択する方法が模索されているようです。
     - [[Capacity-Aware Mixture Law Enables Efficient LLM Data Optimization, Jingwei Li+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4873)
     - [[Aioli: A Unified Optimization Framework for Language Model Data Mixing, Mayee F. Chen+, ICLR'25, 2024.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/4254)
     - [[Adaptive Data Optimization: Dynamic Sample Selection with Scaling Laws, Yiding Jiang+, ICLR'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/4255)
