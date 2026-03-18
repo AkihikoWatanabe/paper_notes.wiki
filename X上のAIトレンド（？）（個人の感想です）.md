@@ -2,7 +2,7 @@
 
 # News
 - 2026.03
-  - 大規模な動画データセットの公開が増えてきました。
+  - World Models, EmbodiedAIの研究が加速を受け、基盤となるデータセットが不足していることを受け、大規模な動画データセットの公開が増えてきました。
     - [[xperience-10m, ropedia-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4922)
     - [[computer-use-large, markov-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4908)
     - [[Solaris: Building a Multiplayer Video World Model in Minecraft, Georgy Savva+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4910)
