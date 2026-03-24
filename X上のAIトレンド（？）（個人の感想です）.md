@@ -47,6 +47,9 @@
     - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2186)
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
+  - 2026年2月時点で、オリジナルのLoRAが提案されてから約50種類以上の変種が提案されてきましたが、コーディング・数学ドメインにおいて、さまざまなモデルスケール・バッチサイズ・学習率で広範な追試を実施し代表的な手法を再評価したところ、学習率を適切に調整したLoRAが依然として後続のモデルと同等以上に到達することが実験的に示されました。これを受けて、後続の手法は比較の際にハイパーパラメータの調整が不十分であることが指摘されています。
+    - [[Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning, Yu-Ang Lee+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4483)
+    - [[LoRA: Low-Rank Adaptation of Large Language Models, Edward J. Hu+, ICLR'22]](https://github.com/AkihikoWatanabe/paper_notes/issues/1956)
   - Agentの能力を独自に定義した指示やcontext, ツールで拡張するパッケージである `Agent Skills` に関して、実際のdownstreamタスクに与える影響を分析するための初めてのベンチマークがリリースされました。得られたtakeawayについては下記文献のIssueをご参照ください。
     - [[SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks, Xiangyi Li+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4591)
   - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
