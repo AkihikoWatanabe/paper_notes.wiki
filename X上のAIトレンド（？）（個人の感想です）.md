@@ -2,6 +2,7 @@
 
 # News
 - 2026.03
+  - AI Agentにおけるlong horizonなタスクに対する処理能力向上が盛んに研究される中、trajectoryを生成したモデル自身が、生成したtrajectoryを要約することでcontextを圧縮する技術が登場し、CursorのComposer 2で活用されました。
   - World Models, EmbodiedAI研究の加速を受け、基盤となるデータセットの不足を改善するため、大規模な動画データセットの公開が増えてきました。
     - [[xperience-10m, ropedia-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4922)
     - [[computer-use-large, markov-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4908)
