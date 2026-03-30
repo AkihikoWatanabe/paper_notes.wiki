@@ -3,6 +3,9 @@
 # News
 - 2026.03
   - AI Agentにおけるlong horizonなタスクに対する処理能力向上が盛んに研究される中、trajectoryを生成したモデル自身が、生成したtrajectoryを要約することでcontextを圧縮する技術が登場し、CursorのComposer 2で活用されました。
+    - [[より長いホライズンに向けた Composer の学習, Cursor, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4958)
+    - [[Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL, Ian Wu+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4439)
+    - [[InftyThink+: Effective and Efficient Infinite-Horizon Reasoning via Reinforcement Learning, Yuchen Yan+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4484)
   - World Models, EmbodiedAI研究の加速を受け、基盤となるデータセットの不足を改善するため、大規模な動画データセットの公開が増えてきました。
     - [[xperience-10m, ropedia-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4922)
     - [[computer-use-large, markov-ai, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4908)
