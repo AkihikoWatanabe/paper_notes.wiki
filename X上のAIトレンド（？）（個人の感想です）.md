@@ -73,6 +73,7 @@
       - reasoning traceの各生成stepにおいて、discreteなtokenではなく、continuous vectorによるk個のsoft-tokenを生成することで多様な思考過程を同時に表現し、最終的にsoft-tokenを集約し応答を得るような手法で、parallel/sequential test-time scalingの双方に効果があることを示した研究
     - [[Think Longer to Explore Deeper: Learn to Explore In-Context via Length-Incentivized Reinforcement Learning, Futing Wang+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4562)
       - ポリシーが正解できなかった場合に"いつもより少しだけ長く考える"ことを奨励し、かつ特定の思考のstateに頻繁に訪れた場合にペナルティを与えるような報酬設計によって、思考過程の多様性と必要に応じて長く思考する挙動を身に着けさせることで、Sequentialなtest-time-scalingの性能をRLによって改善する手法 
+    - [[ParaGator: Learning to Aggregate through Online RL, Li+, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/5058)
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
     - [[Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models, Siyan Zhao+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4275)
     - [[Self-Distillation Enables Continual Learning, Idan Shenfeld+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4329)
