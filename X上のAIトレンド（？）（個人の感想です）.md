@@ -66,7 +66,13 @@
     - GPT-5.2
     - ...
 - 2026.01
-  - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。
+  - Test-time Scalingの性能が向上するようにRLでpost-trainingする方向性の研究が増えてきたように感じます。\
+    - [[PaCoRe: Learning to Scale Test-Time Compute with Parallel Coordinated Reasoning, Jingcheng Hu+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4236)
+      - モデルが複数のReasoning traceを生成し、それぞれに対してCompaction Functionを適用しtraceを圧縮してCompaction Message Mを形成。prompt xに対して追加でMを付与して同様の処理を繰り返すことでcontext windowの制約を超えたresoning能力を獲得する手法（Parallel/Sequential test-time scalingの良い所どりをしている）
+    - [Multiplex Thinking: Reasoning via Token-wise Branch-and-Merge, Yao Tang+, arXiv'26, 2026.01]
+      - reasoning traceの各生成stepにおいて、discreteなtokenではなく、continuous vectorによるk個のsoft-tokenを生成することで多様な思考過程を同時に表現し、最終的にsoft-tokenを集約し応答を得るような手法で、parallel/sequential test-time scalingの双方に効果があることを示した研究
+    - [[Think Longer to Explore Deeper: Learn to Explore In-Context via Length-Incentivized Reinforcement Learning, Futing Wang+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4562)
+      - ポリシーが正解できなかった場合に"いつもより少しだけ長く考える"ことを奨励し、かつ特定の思考のstateに頻繁に訪れた場合にペナルティを与えるような報酬設計によって、思考過程の多様性と必要に応じて長く思考する挙動を身に着けさせることで、Sequentialなtest-time-scalingの性能をRLによって改善する手法 
   - Self-Distillationに基づくRLに関する研究が同時期に多く出てきました。
     - [[Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models, Siyan Zhao+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4275)
     - [[Self-Distillation Enables Continual Learning, Idan Shenfeld+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4329)
