@@ -52,8 +52,8 @@
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
   - AI Agentのlong horizonタスクに対する性能を向上させるために、タスクをサブタスクに分解し（場合によっては異なるエージェントに）実行させ、結果を圧縮してContextとして加える操作を繰り返すことで、Contextをマネジメントしながら並列で複雑なタスクを遂行するRLに基づいた手法が提案され、Kimi K2.5で活用されました。
-    - context folding 2025.10
-    - AgentSwarm, 2026.02
+    - [[Scaling Long-Horizon LLM Agent via Context-Folding, Weiwei Sun+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3305)
+    - [[Kimi K2.5: Visual Agentic Intelligence, Kimi Team+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4316)
   - 2026年2月時点で、オリジナルのLoRAが提案されてから約50種類以上の変種が提案されてきましたが、コーディング・数学ドメインにおいて、さまざまなモデルスケール・バッチサイズ・学習率で広範な追試を実施し代表的な手法を再評価したところ、学習率を適切に調整したLoRAが依然として後続のモデルと同等以上に到達することが実験的に示されました。これを受けて、後続の手法は比較の際にハイパーパラメータの調整が不十分であることが指摘されています。
     - [[Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning, Yu-Ang Lee+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4483)
     - [[LoRA: Low-Rank Adaptation of Large Language Models, Edward J. Hu+, ICLR'22]](https://github.com/AkihikoWatanabe/paper_notes/issues/1956)
