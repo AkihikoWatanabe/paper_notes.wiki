@@ -1,3 +1,4 @@
+- ライセンス、まとめる粒度などは今後要確認
 - Data + Code + Open-Source License
   - [[OpenLLaMA, Xinyang+, 2023.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/618)
   - [[Introducing Marin: An Open Lab for Building Foundation Models, marin-community, 2025.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5035)
