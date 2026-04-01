@@ -1,6 +1,6 @@
 - ライセンス、まとめる粒度などは今後要確認
   - DCLMを入れるならNemotron-CCとかも入れるべきなのでは、とか
-  - Open-R1とか入ってないぞ・・・？とか...
+  - NemotronとOpen-R1とか入ってないぞ・・・？とか...
 
 - Data + Code + Open-Source License
   - [[GPT-NeoX-20B: An Open-Source Autoregressive Language Model, Sid Black+, arXiv'22, 2022.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5067)
