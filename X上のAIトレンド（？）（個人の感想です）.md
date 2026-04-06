@@ -1,6 +1,10 @@
 **個人がXを観測した範囲での感想なので、間違いなく抜けや見落としがあります。ご容赦ください!! 更新も不定期です!!**
 
 # News
+- 2026.04
+  - AI Agentがcontinual learningを実現する方法として、初期は実行時のtrajectoryをmemoryに蓄積し、実行時にmemory中のtrajectoryを検索して活用する方法が提案され、その後生のtrajectoryを活用する方法はcontextを無駄遣いするため生のtrajectoryをAgent Skillsに蒸留するアプローチが提案されてきたようですが、蒸留したAgent Skillsをモデルの内部パラメータに組み込むようなアプローチを提案する研究が出てきました。
+    - #5113
+    - #4526
 - 2026.03
   - AI Agentにおけるlong horizonなタスクに対する処理能力向上が盛んに研究される中、trajectoryを生成したモデル自身が、生成したtrajectoryを要約することでcontextを圧縮する技術が登場し、CursorのComposer 2で活用されました。
     - [[より長いホライズンに向けた Composer の学習, Cursor, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4958)
