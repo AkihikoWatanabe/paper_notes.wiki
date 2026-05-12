@@ -6,6 +6,7 @@
     - #1465
     - #4261
     - #5474
+    - #2223
   - 最先端のOpenWeight LLMにおいて、Multi-teacher On-Policy Distilation (MOPD)を用いることで、特定の能力に特化させると他の能力が劣化するLLM post-trainingにおけるジレンマを克服する動きが増えてきました。
     - #5427
 - 2026.04
