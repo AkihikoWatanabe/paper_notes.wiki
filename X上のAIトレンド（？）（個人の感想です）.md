@@ -2,6 +2,10 @@
 
 # News
 - 2026.05
+  - LLMの重みを多様体上に配置するような制約を導入することで事前学習を安定化する技術に関する研究が増えてきました。実際、nanoGPT Speedrunにおいて、重みをフロベニウスノルムによって正規化することで多様体上に配置されるように明示的に制約したMuon（Hyperball Optimization)がSoTAを更新しています。
+    - #1465
+    - #4261
+    - #5474
   - 最先端のOpenWeight LLMにおいて、Multi-teacher On-Policy Distilation (MOPD)を用いることで、特定の能力に特化させると他の能力が劣化するLLM post-trainingにおけるジレンマを克服する動きが増えてきました。
     - #5427
 - 2026.04
