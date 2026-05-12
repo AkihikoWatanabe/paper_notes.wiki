@@ -2,7 +2,7 @@
 
 # News
 - 2026.05
-  - LLMの重みを超球面上に配置するような制約を導入することで事前学習を安定化する技術に関する研究が注目されているように感じます。実際、[nanoGPT Speedrun](https://github.com/AkihikoWatanabe/paper_notes/issues/2223)において、重みをフロベニウスノルムによって正規化する（Hyperball Optimization)ことで、超球面上に配置されるように明示的に制約したOptimiserがSoTAを更新しています。
+  - LLMの重みを超球面上に配置するような制約を導入することで事前学習を安定化する技術に関する研究が注目されているように感じます。実際、[nanoGPT Speedrun](https://github.com/AkihikoWatanabe/paper_notes/issues/2223)において、重みをフロベニウスノルムによって正規化した上で最適化する (Hyperball Optimization) ことで、超球面上に配置されるように明示的に制約したOptimiserがSoTAを更新しています。
     - [[nGPT: Normalized Transformer with Representation Learning on the Hypersphere, Ilya Loshchilov+, ICLR'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/1465)
     - [[Fantastic Pretraining Optimizers and Where to Find Them 2.1: Hyperball Optimization, Wen+, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4261)
     - [[Demystifying Manifold Constraints in LLM Pre-training, Kang An+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5474)
