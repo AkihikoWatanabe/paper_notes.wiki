@@ -7,12 +7,16 @@
     - [[Fantastic Pretraining Optimizers and Where to Find Them 2.1: Hyperball Optimization, Wen+, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4261)
     - [[Demystifying Manifold Constraints in LLM Pre-training, Kang An+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5474)
   - 最先端のOpenWeight LLMにおいて、Multi-teacher On-Policy Distilation (MOPD)を用いることで、特定の能力に特化させると他の能力が劣化するLLM post-trainingにおけるジレンマを克服する動きが増えてきました。
-    - [Multi-Teacher On-Policy Distillation: A New Post-Training Primitive, Yumo Xu, 2026.04](https://github.com/AkihikoWatanabe/paper_notes/issues/5427)
+    - [[Multi-Teacher On-Policy Distillation: A New Post-Training Primitive, Yumo Xu, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5427)
+    - [[Introducing MiMo-V2-Flash, Xiaomi, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3961)
+    - [[GLM-5: from Vibe Coding to Agentic Engineering, GLM-5 Team+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4618)
+    - [[Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation, Zhuolin Yang+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4945)
+    - [[DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence, DeepSeek-AI, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5316)
 - 2026.04
   - LLM ServingにおけるKV Cacheの量子化/圧縮に関する研究が増えてきました。
   - AI Agentの評価として、評価のために作られたSandbox (Environment)ではなく、実在する現実のプロダクション環境で評価する研究が増えてきました。Sandboxではうまくいくモデルも、現実に存在する環境になると苦戦するようです。
-    - [ClawBench: Can AI Agents Complete Everyday Online Tasks?, Yuxuan Zhang+, arXiv'26, 2026.04](https://github.com/AkihikoWatanabe/paper_notes/issues/5201)
-    - [LinuxArena: A Control Setting for AI Agents in Live Production Software Environments, Tyler Tracy+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5280)
+    - [[ClawBench: Can AI Agents Complete Everyday Online Tasks?, Yuxuan Zhang+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5201)
+    - [[LinuxArena: A Control Setting for AI Agents in Live Production Software Environments, Tyler Tracy+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5280)
   - AI Agentがcontinual learningを実現する方法として、初期は実行時のtrajectoryをmemoryに蓄積し、実行時にmemory中のtrajectoryを検索して活用する方法が提案され、その後生のtrajectoryを活用する方法はcontextを無駄遣いするため生のtrajectoryをAgent Skillsに蒸留するアプローチが提案されてきたようですが、蒸留したAgent Skillsをモデルの内部パラメータに組み込むようなアプローチを提案する研究が出てきました。
     - [[SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning, Peng Xia+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4526)
     - [[SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization, Zhengxi Lu+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5113)
