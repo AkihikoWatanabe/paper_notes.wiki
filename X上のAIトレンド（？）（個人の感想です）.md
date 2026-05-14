@@ -70,7 +70,7 @@
     - [[FlexOlmo: Open Language Models for Flexible Data Use, Weijia Shi+, NeurIPS'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2186)
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
-  - AI Agentをより多様、かつlong-horizon（長期の思考家庭）が必要なタスクに汎化させるために、RLのためのデータを自動的に生成可能なEnvironmentを構築する研究が盛んになってきました。
+  - AI Agentをより多様、かつlong-horizon（長期の思考家庭）が必要なタスクに汎化させるために、RLのためのtrajectoryデータを自動的に生成、あるいはAI Agentがタスクに取り組みoutcomeを評価するため環境（Environment）を構築する研究が盛んになってきました。
     - `Environment` タグが付与された[Issue](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AEnvironment)をご参照ください。
   - AI Agentのlong horizonタスクに対する性能を向上させるために、タスクをサブタスクに分解し（場合によっては異なるエージェントに）実行させ、結果を圧縮してContextとして加える操作を繰り返すことで、Contextをマネジメントしながら並列で複雑なタスクを遂行するRLに基づいた手法が提案され、Kimi K2.5で活用されました。
     - [[Scaling Long-Horizon LLM Agent via Context-Folding, Weiwei Sun+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3305)
