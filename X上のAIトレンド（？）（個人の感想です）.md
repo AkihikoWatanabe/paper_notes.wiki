@@ -71,6 +71,7 @@
     - [[Scaling Laws for Differentially Private Language Models, Ryan McKenna+, ICML'25, 2025.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/2791)
 - 2026.02
   - AI Agentをより多様、かつlong-horizon（長期の思考家庭）が必要なタスクに汎化させるために、RLのためのtrajectoryデータを自動的に生成、あるいはAI Agentがタスクに取り組みoutcomeを評価するため環境（Environment）を構築する研究が盛んになってきました。
+    - ここで言う環境とは、多くの場合Docker Containerのような仮想環境であり、Containerの中にはAI Agentが利用可能なツール群の定義や、実施するタスクのInstruction、タスクのoutcomeの正誤を判定するためのVerificationなどの仕組みが備わっています。
     - `Environment` タグが付与された[Issue](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AEnvironment)をご参照ください。
   - AI Agentのlong horizonタスクに対する性能を向上させるために、タスクをサブタスクに分解し（場合によっては異なるエージェントに）実行させ、結果を圧縮してContextとして加える操作を繰り返すことで、Contextをマネジメントしながら並列で複雑なタスクを遂行するRLに基づいた手法が提案され、Kimi K2.5で活用されました。
     - [[Scaling Long-Horizon LLM Agent via Context-Folding, Weiwei Sun+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3305)
