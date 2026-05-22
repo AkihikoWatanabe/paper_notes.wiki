@@ -5,6 +5,7 @@
   - 推論能力向上のためにloop構造を持つtransformerアーキテクチャ(latent reasoning)に関する研究が加速し始めました。(long-contextを効率的に扱うことがmotivationとして強いSSM, LinearAttention系は除く)
     - [[Universal Transformers, Mostafa Dehghani+, ICLR'19]](https://github.com/AkihikoWatanabe/paper_notes/issues/2605)
     - [[Looped Transformers are Better at Learning Learning Algorithms, Liu Yang+, ICLR'24]](https://github.com/AkihikoWatanabe/paper_notes/issues/2611)
+    - [[Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation, Sangmin Bae+, NeurIPS'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/2241)
     - [[Less is More: Recursive Reasoning with Tiny Networks, Alexia Jolicoeur-Martineau, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3189)
     - [[Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts, Yeskendir Koishekenov+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3269)
     - [[Recursive Language Models, Zhang+, MIT CSAIL, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3457)
