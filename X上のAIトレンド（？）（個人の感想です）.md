@@ -2,6 +2,24 @@
 
 # News
 - 2026.05
+  - AI Safety
+    - 5531
+    - 5477
+    - 5458
+    - 5457
+    - 5394
+    - 5013
+    - 4772
+    - 4203
+    - 4198
+    - 3779
+    - 3657
+    - 3424
+    - 3323
+    - 3157
+    - 2903
+    - 1908
+    - [[AI Safety related issues]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Safety%22&page=1)
   - 推論能力向上のためにloop構造を持つtransformerアーキテクチャ(latent reasoning)に関する研究が加速し始めました。(long-contextを効率的に扱うことがmotivationとして強いSSM, LinearAttention系は除く)
     - [[Universal Transformers, Mostafa Dehghani+, ICLR'19]](https://github.com/AkihikoWatanabe/paper_notes/issues/2605)
     - [[Looped Transformers are Better at Learning Learning Algorithms, Liu Yang+, ICLR'24]](https://github.com/AkihikoWatanabe/paper_notes/issues/2611)
