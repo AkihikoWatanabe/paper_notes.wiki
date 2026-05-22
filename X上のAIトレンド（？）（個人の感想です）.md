@@ -2,7 +2,22 @@
 
 # News
 - 2026.05
-  - Recursive/Recurrentな構造を持つtransformerアーキテクチャに関する研究が加速し始めました。
+  - 推論能力向上のためにloop構造を持つtransformerアーキテクチャ(latent reasoning)に関する研究が加速し始めました。(long-contextを効率的に扱うことがmotivationとして強いSSM, LinearAttention系は除く)
+    - #2605
+    - #2611
+    - #3189
+    - #3269
+    - #3457
+    - #3514
+    - #4114
+    - #5227
+    - #5364
+    - #5365
+    - #5375
+    - #5415
+    - #5509
+    - #5518
+    - [[list of RecurrentModels/RecursiveModels issues]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3ARecursiveModels%20OR%20label%3ARecurrentModels&page=1)
   - LLMの重みを超球面上に配置するような制約を導入することで事前学習を安定化する技術に関する研究が注目されているように感じます。実際、[nanoGPT Speedrun](https://github.com/AkihikoWatanabe/paper_notes/issues/2223)において、重みをフロベニウスノルムによって正規化した上で最適化する (Hyperball Optimization) ことで、超球面上に配置されるように明示的に制約したOptimiserがSoTAを更新しています。
     - [[nGPT: Normalized Transformer with Representation Learning on the Hypersphere, Ilya Loshchilov+, ICLR'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/1465)
     - [[Fantastic Pretraining Optimizers and Where to Find Them 2.1: Hyperball Optimization, Wen+, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4261)
