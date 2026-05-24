@@ -5,22 +5,22 @@
   - AI Agentsのon-policy RLによるPost-Trainingにおいて、従来はoutcome-basedなrewardを用いるのが主流でしたが、outcomeだけでなく、環境からのフィードバックをそのままポリシーが予測するようなcross-entropy lossを用いることで、ターミナル環境においてモデルがターミナルのダイナミクスを理解し、より高いin-distribution/out-of-distributionに対する予測性能を発揮することが示されました。また、モデルが一度環境のダイナミクスを理解した後は、モデルが何らかのアクションを実行し、アクションに対する環境からのフィードバックを予測した結果を、環境からの実際の応答との間でcross-entropy lossを用いて学習するだけで、タスクの性能が向上することが示されました（ただし、このような学習を続けた結果継続的に学習が持続するかはまだ不明）。これは世界からの応答そのものが何らかの学習のシグナルを含んでおり、世界そのもののダイナミクスをモデルに理解させ、モデル内部に暗黙的なメンタルモデル（世界モデル）を内包させ、未来を予測できるようにする研究の一種とも見ることができます。本研究は潜在的に環境からrichなフィードバックが存在し、モデルが環境のダイナミクスを学習できる場合は広く適用できる可能性が高く、大きなブレークスルーになる可能性があります。手法の適用方法も非常にシンプルで、実装上の変更は従来の実装において環境からの応答のcross-entropy lossにmaskをかけていたものを除外するだけで良く、追加の計算コストも生じません。今後モデルに環境のダイナミクスそのものを理解させcontinual-learningを実現するような方向性の研究が進展する可能性があります。
     - [[ECHO: Terminal Agents Learn World Models for Free, Dimitris Papailiopoulos+, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5540)
   - AI Safety
-    - 5531
-    - 5477
-    - 5458
-    - 5457
-    - 5394
-    - 5013
-    - 4772
-    - 4203
-    - 4198
-    - 3779
-    - 3657
-    - 3424
-    - 3323
-    - 3157
-    - 2903
-    - 1908
+    - [[Safety Alignment Should Be Made More Than Just a Few Tokens Deep, Xiangyu Qi+, ICLR'25]](https://github.com/AkihikoWatanabe/paper_notes/issues/1908)
+    - [[Constitutional AI: Harmlessness from AI Feedback, Yuntao Bai+, arXiv'22]](https://github.com/AkihikoWatanabe/paper_notes/issues/2903)
+    - [[Bayesian scaling laws for in-context learning, Aryaman Arora+, COLM'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3157)
+    - [[Agentic Misalignment: How LLMs Could Be Insider Threats, Aengus Lynch+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3323)
+    - [[Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!, Xiangyu Qi+, ICLR'24, 2023.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3424)
+    - [[Open Technical Problems in Open-Weight AI Model Risk Management, Casper+, SSRN'25, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3657)
+    - [[Natural Emergent Misalignment from Reward Hacking in Production RL, Monte MacDiarmid+, arXiv'25, 2025.11]](https://github.com/AkihikoWatanabe/paper_notes/issues/3779)
+    - [[Training large language models on narrow tasks can lead to broad misalignment, Nature 649, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4198)
+    - [[Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs, Jan Betley+, arXiv'25, 2025.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4203)
+    - [[New ARENA material: 8 exercise sets on alignment science & interpretability, CallumMcDougall, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4772)
+    - [[Here are the 2025 AI safety papers and posts I like the most, Fabien Roger, LW, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/5013)
+    - [[Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers, Jan Dubiński+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5394)
+    - [[Exploration Hacking: Can LLMs Learn to Resist RL Training?, Eyon Jang+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5457)
+    - [[Natural Language Autoencoders: Turning Claude’s thoughts into text, Anthropic, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5458)
+    - [[Teaching Claude why, Anthropic, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5477)
+    - [[Negation Neglect: When models fail to learn negations in training, Harry Mayne+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5531)
     - [[AI Safety related issues]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Safety%22&page=1)
   - 推論能力向上のためにloop構造を持つtransformerアーキテクチャ(latent reasoning)に関する研究が加速し始めました。(long-contextを効率的に扱うことがmotivationとして強いSSM, LinearAttention系は除く)
     - [[Universal Transformers, Mostafa Dehghani+, ICLR'19]](https://github.com/AkihikoWatanabe/paper_notes/issues/2605)
