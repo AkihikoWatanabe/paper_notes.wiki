@@ -38,6 +38,7 @@
     - [[Recursive Multi-Agent Systems, Xiyuan Yang+, arXiv'26, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5415)
     - [[HRM-Text: Efficient Pretraining Beyond Scaling, Guan Wang+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5509)
     - [[Generative Recursive Reasoning, Junyeob Baek+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5518)
+    - [[Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning, Benhao Huang+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5550)
     - [[list of latent reasoning issues]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20(label%3ARecursiveModels%20OR%20label%3ARecurrentModels)%20AND%20label%3ALatentReasoning)
   - LLMの重みを超球面上に配置するような制約を導入することで事前学習を安定化する技術に関する研究が注目されているように感じます。実際、[nanoGPT Speedrun](https://github.com/AkihikoWatanabe/paper_notes/issues/2223)において、重みをフロベニウスノルムによって正規化した上で最適化する (Hyperball Optimization) ことで、超球面上に配置されるように明示的に制約したOptimiserがSoTAを更新しています。
     - [[nGPT: Normalized Transformer with Representation Learning on the Hypersphere, Ilya Loshchilov+, ICLR'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/1465)
