@@ -2,7 +2,7 @@
 
 # News
 - 2026.06
-  - AI AgentがProactiveにユーザの意図を考慮してタスクを遂行するためのベンチマーク
+  - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
 - 2026.05
   - Post-Training RL/Continual Learningにブレークスルーの可能性（?）
     - AI Agentsのon-policy RLによるPost-Trainingにおいて、従来はoutcome-basedなrewardを用いるのが主流でしたが、outcomeだけでなく、環境からのフィードバックをそのままポリシーが予測するようなcross-entropy lossを用いることで、ターミナル環境においてモデルがターミナルのダイナミクスを理解し、より高いin-distribution/out-of-distributionに対する予測性能を発揮することが示されました。
