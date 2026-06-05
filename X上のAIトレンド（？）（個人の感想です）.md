@@ -51,12 +51,20 @@
     - [[nGPT: Normalized Transformer with Representation Learning on the Hypersphere, Ilya Loshchilov+, ICLR'25, 2024.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/1465)
     - [[Fantastic Pretraining Optimizers and Where to Find Them 2.1: Hyperball Optimization, Wen+, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4261)
     - [[Demystifying Manifold Constraints in LLM Pre-training, Kang An+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5474)
-  - 最先端のOpenWeight LLMにおいて、Multi-teacher On-Policy Distilation (MOPD)を用いることで、特定の能力に特化させると他の能力が劣化するLLM post-trainingにおけるジレンマを克服する動きが増えてきました。
+  - 最先端のOpenWeight LLMにおいて、Multi-teacher On-Policy Distillation (MOPD)を用いることで、特定の能力に特化させると他の能力が劣化するLLM post-trainingにおけるジレンマを克服する動きが増えてきました。
     - [[Multi-Teacher On-Policy Distillation: A New Post-Training Primitive, Yumo Xu, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5427)
     - [[Introducing MiMo-V2-Flash, Xiaomi, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/3961)
     - [[GLM-5: from Vibe Coding to Agentic Engineering, GLM-5 Team+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4618)
     - [[Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation, Zhuolin Yang+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4945)
     - [[DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence, DeepSeek-AI, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5316)
+    - On-Policy (Self-)Distillationに関する解説や論文は以下
+      - [[On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes, Rishabh Agarwal+, ICLR'24, 2023.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/3512)
+      - [[Self-Distillation Enables Continual Learning, Idan Shenfeld+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4329)
+      - [[Reinforcement Learning via Self-Distillation, Jonas Hübotter+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4336)
+      - [[Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models, Siyan Zhao+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4275)
+      - [[On-Policy Distillation, Thinking Machines, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/3471)
+      - [[Understanding Self-Distillation and Privileged Information Distillation, Penaloza+, 2026]](https://github.com/AkihikoWatanabe/paper_notes/issues/5704)
+      - [[OPSD Lecture by Sasha Rush]](https://x.com/srush_nlp/status/2062359839783657816?s=20)
 - 2026.04
   - LLM ServingにおけるKV Cacheの量子化/圧縮に関する研究が増えてきました。
   - AI Agentの評価として、評価のために作られたSandbox (Environment)ではなく、実在する現実のプロダクション環境で評価する研究が増えてきました。Sandboxではうまくいくモデルも、現実に存在する環境になると苦戦するようです。
