@@ -57,6 +57,7 @@
     - [[GLM-5: from Vibe Coding to Agentic Engineering, GLM-5 Team+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4618)
     - [[Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation, Zhuolin Yang+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4945)
     - [[DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence, DeepSeek-AI, 2026.04]](https://github.com/AkihikoWatanabe/paper_notes/issues/5316)
+    - [[NVIDIA Nemotron 3 Ultra, nvidia, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5687)
     - On-Policy (Self-)Distillationに関する解説や論文は以下
       - [[On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes, Rishabh Agarwal+, ICLR'24, 2023.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/3512)
       - [[Self-Distillation Enables Continual Learning, Idan Shenfeld+, arXiv'26, 2026.01]](https://github.com/AkihikoWatanabe/paper_notes/issues/4329)
