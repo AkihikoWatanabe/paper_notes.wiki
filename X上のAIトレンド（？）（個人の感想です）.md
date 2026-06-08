@@ -2,6 +2,7 @@
 
 # News
 - 2026.06
+  - VLA/WorldActionModelのための事前学習
   - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
 - 2026.05
   - Post-Training RL/Continual Learningにブレークスルーの可能性（?）
