@@ -2,6 +2,7 @@
 
 # News
 - 2026.06
+  - TransformerにConvolutionを導入することで性能を改善する研究が増えてきました。
   - VLA/WorldActionModelのための事前学習
   - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
 - 2026.05
