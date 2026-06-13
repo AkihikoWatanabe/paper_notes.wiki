@@ -2,6 +2,7 @@
 
 # News
 - 2026.06
+  - VLAや動画生成モデルも世界のダイナミクスを理解している可能性
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
   - TransformerにConvolutionを導入することで性能を改善する研究が増えてきました。
   - VLA/WorldActionModelのための事前学習
