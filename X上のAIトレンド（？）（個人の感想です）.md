@@ -8,6 +8,7 @@
     - #5799
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
   - TransformerにConvolutionを導入することで性能を改善する研究が増えてきました。
+    - #5696
   - VLA/WorldActionModelのための事前学習
   - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
 - 2026.05
