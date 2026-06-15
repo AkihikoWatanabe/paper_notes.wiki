@@ -3,9 +3,9 @@
 # News
 - 2026.06
   - VLAや動画生成モデルも世界のダイナミクスを理解している可能性
-    - #5739
-    - #5798
-    - #5799
+    - [[The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show, Parsa Esmati+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5739)
+    - [[Improving Robotic Generalist Policies via Flow Reversal Steering, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5798)
+    - [[MineExplorer: Evaluating Open-World Exploration of MLLM Agents in Minecraft, Tianjie Ju+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5799)
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
   - TransformerにConvolutionを導入することで性能を改善する研究が増えてきました。
     - #5696
