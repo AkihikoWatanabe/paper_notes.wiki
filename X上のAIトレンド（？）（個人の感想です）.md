@@ -2,7 +2,7 @@
 
 # News
 - 2026.06
-  - 動画生成モデルの内部表現に対する線形プロービングから拡散過程における物理的に正しいか否かに関する妥当性が二値分類ができることが示され、（JEPAのようなモデルだけでなく）動画生成モデルでも世界のダイナミクスを理解している可能性が示唆されました。
+  - 動画生成モデルの内部表現を用いた線形プロービングから動画が物理的に正しいか（物理的な妥当性）を二値分類ができることが示され、（JEPAのようなモデルだけでなく）動画生成モデルでも世界のダイナミクスを理解している可能性が示唆されました。
     - [[The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show, Parsa Esmati+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5739)
     - [[Interpreting Physics in Video World Models, Sonia Joseph+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/5740)
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
