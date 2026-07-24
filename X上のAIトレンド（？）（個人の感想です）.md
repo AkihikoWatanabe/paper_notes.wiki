@@ -179,6 +179,7 @@
       - [[Scaling Beyond Masked Diffusion Language Models, Subham Sekhar Sahoo+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4604)
     - Pretraining Weight Decay を大きくするとPerplexityは悪化するが、SFTを通じて最終的に得られるdownstream taskの性能のgainは増える
       - [[Weight Decay Improves Language Model Plasticity, Tessa Han+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4537)
+    - [[事前学習とSFTのdownstream taskの関連性に関する研究のリスト]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3APretraining%20label%3A%22Supervised-FineTuning%20(SFT)%22%20and%20label%3ADownstreamTasks)
   - 物理学・数学・コンピュータサイエンスにおけるScientific Discoveryに関する研究においていくつかの動きがありました（後ほど追記）。
     - First Proof
     - Gemini DeepThink
