@@ -28,8 +28,16 @@
     - [[The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show, Parsa Esmati+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5739)
     - [[Interpreting Physics in Video World Models, Sonia Joseph+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/5740)
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
-  - TransformerにConvolutionを導入することで性能を改善する研究が増えてきました。
-    - #5696
+  - Transformerにshort convolutionsを導入することで性能を改善する研究・モデルが増えてきました。
+    - KV projectionの後にconvを導入
+      - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
+    - KV projectionの後 + 残差ストリーム合流直前にconvを導入
+      - [[Inkling: Our open-weights model, THINKING MACHINES, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6049)
+    - [[Dynamic Short Convolutions Improve Transformers, Oliver Sieberling+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5696)
+    - Liquid Foundation Models (LFM) でも short convolutions が利用されていた
+      - [[LFM2-2.6B-Exp, LiquidAI, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/4072)
+    - このアーキテクチャは NIPS'21 において提案されたものが関連していると考えられ、下記研究ではQKV projection の後にconvolutionを導入することで性能が改善することが提案されている。
+      - [[Primer: Searching for Efficient Transformers for Language Modeling, David R. So+, NIPS'21, 2021.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/4577)
   - VLA/WorldActionModelのための事前学習
   - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
 - 2026.05
