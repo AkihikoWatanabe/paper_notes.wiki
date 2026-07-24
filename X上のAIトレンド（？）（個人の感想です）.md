@@ -3,24 +3,26 @@
 # News
 - 2026.07
   - Kimi K3がリリースされ Artificial Analysis IndexでOpus 4.8を上回っただけでなく、いくつかのベンチマークではFable5超えを達成しているようです。少なくともベンチマーク上の評価でOpenWeightモデルがProprietaryモデルにここまで肉薄、あるいは上回ったのは驚きであり、（おそらく初めてなので）歴史的な出来事に感じます。
-    - #6057
+    - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
   - On-Policy Self-Distillationによって、推論能力が劣化したり、OODに対する汎化性能の低下、破壊的忘却を誘発するなど、様々な限界に関する研究
-    - #5994
-    - #5995
-    - #6029
-    - #6061
+    - [[Denser $\neq$ Better: Limits of On-Policy Self-Distillation for Continual Post-Training, Meng Wang+, arXiv'26, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/5994)
+    - [[Purified OPSD: On-Policy Self-Distillation Without Losing How to Think, Zhanming Shen+, arXiv'26, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/5995)
+    - [[Rethinking On-Policy Self-Distillation for Thinking Models, Simran Kaur+, arXiv'26, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6029)
+    - [[List of issues regarding On-Policy Self-Distillation]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AOn-Policy%20and%20label%3ADistillation%20and%20label%3ASelfDistillation)
   - LLMの事前学習におけるデータの繰り返し利用のダイナミクスに関する研究。
-    - #1829
-    - #5432
-    - #5433
-    - #5773
-    - #5984
-    - #6034
+    - [[Scaling Data-Constrained Language Models, Niklas Muennighoff+, NeurIPS'23]](https://github.com/AkihikoWatanabe/paper_notes/issues/1829)
+    - [[InfoLaw: Information Scaling Laws for Large Language Models with Quality-Weighted Mixture Data and Repetition, Fengze Liu+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5432)
+    - [[Prescriptive Scaling Laws for Data Constrained Training, Justin Lovelace+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5433)
+    - [[Repetition Mismatch: Why Data Mixture Experiments Don't Scale and How to Fix Them, Kevin Zhou+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5773)
+    - [[Internal Data Repetition Destroys Language Models, Jessica Chudnovsky+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5984)
+    - [[Train Smarter, Not Longer: Memorization-Guided Data Reuse for Efficient LLM Training, Jingwei Zuo+, arXiv'26, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6034)
+    - [[list of issues regarding DataRepetition]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3ADataRepetition)
   - On-Policy Distillationに関する効率化、多様性、安定性の向上やマルチターンへの適用関する研究
-  - マルチエージェントシステムにおいて、エージェント間の協働に関する研究。たとえば、協働することがバイアスによって難しいことを示す研究や、協働することを学習するような研究がある。
-    - #5917
-    - #5997
-    - #5932
+  - マルチエージェントシステムにおける、エージェント間の協働に関する研究。たとえば、協働することがバイアスによって難しいことを示す研究や、協働することを学習するような研究がある。
+    - [[Multi-Agent Teams Hold Experts Back, Aneesh Pappu+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/5917)
+    - [[When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning, Hyeong Kyu Choi+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/5997)
+    - [[Learning Multi-Agent Coordination via Sheaf-ADMM, Jeffrey Seely+, arXiv'26, 2026.05]](https://github.com/AkihikoWatanabe/paper_notes/issues/5932)
+    - [[list of issues regarding Multi-Agent Systems]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AAIAgents%20and%20label%3AMulti%20and%20label%3ALanguageModel)
 - 2026.06
   - 動画生成モデルの内部表現を用いた線形プロービングから動画が物理的に正しいか（物理的な妥当性）を二値分類ができることが示され、動画生成モデルでも世界のダイナミクスを理解している可能性が示唆されました。
     - [[The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show, Parsa Esmati+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5739)
