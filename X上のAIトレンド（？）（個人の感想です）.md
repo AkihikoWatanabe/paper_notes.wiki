@@ -29,7 +29,7 @@
     - [[Interpreting Physics in Video World Models, Sonia Joseph+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/5740)
   - 事前学習においてData-Constrainedな設定で効率的に学習データを再利用する研究
   - Transformerにshort convolutionsを導入することで性能を改善する研究・モデルが増えてきました。
-    - KV projectionの後にconvを導入
+    - QK projectionの後にconvを導入
       - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
     - KV projectionの後 + 残差ストリーム合流直前にconvを導入
       - [[Inkling: Our open-weights model, THINKING MACHINES, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6049)
