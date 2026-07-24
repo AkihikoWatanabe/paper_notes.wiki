@@ -36,7 +36,7 @@
     - [[Dynamic Short Convolutions Improve Transformers, Oliver Sieberling+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5696)
     - Liquid Foundation Models (LFM) でも short convolutions が利用されていた
       - [[LFM2-2.6B-Exp, LiquidAI, 2025.12]](https://github.com/AkihikoWatanabe/paper_notes/issues/4072)
-    - このアーキテクチャは NIPS'21 において提案されたものが関連していると考えられ、下記研究ではQKV projection の後にconvolutionを導入することで性能が改善することが提案されている。
+    - このアーキテクチャは NIPS'21 において提案されたものが関連していると考えられ、下記研究ではQKV projection の後にconvolutionを導入することで性能が改善することが報告されている。
       - [[Primer: Searching for Efficient Transformers for Language Modeling, David R. So+, NIPS'21, 2021.09]](https://github.com/AkihikoWatanabe/paper_notes/issues/4577)
   - VLA/WorldActionModelのための事前学習
   - Proactiveにユーザの意図を考慮してタスクを遂行するAI Agentとそのためのベンチマーク
