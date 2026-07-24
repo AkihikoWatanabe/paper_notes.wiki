@@ -31,7 +31,7 @@
   - Transformerにshort convolutionsを導入することで性能を改善する研究・モデルが増えてきました。
     - QK projectionの後にconvを導入
       - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
-    - KV projectionの後 + 残差ストリーム合流直前にconvを導入
+    - KV projectionの後 + 残差ストリーム合流前にconvを導入
       - [[Inkling: Our open-weights model, THINKING MACHINES, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6049)
     - [[Dynamic Short Convolutions Improve Transformers, Oliver Sieberling+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5696)
     - Liquid Foundation Models (LFM) でも short convolutions が利用されていた
