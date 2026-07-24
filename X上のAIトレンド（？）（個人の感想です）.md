@@ -172,7 +172,13 @@
     - [[LoRA: Low-Rank Adaptation of Large Language Models, Edward J. Hu+, ICLR'22]](https://github.com/AkihikoWatanabe/paper_notes/issues/1956)
   - Agentの能力を独自に定義した指示やcontext, ツールで拡張するパッケージである `Agent Skills` に関して、実際のdownstreamタスクに与える影響を分析するための初めてのベンチマークがリリースされました。得られたtakeawayについては下記文献のIssueをご参照ください。
     - [[SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks, Xiangyi Li+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4591)
-  - 事前学習とSFT（Finetuning）のdownstreamタスク性能の関係性について調査する研究が増えてきました。
+  - 事前学習とSFT（Finetuning）後のdownstreamタスク性能の関係性について調査する研究が増えてきました。
+    - 事前学習中にweight decayを実施しないWarmup-Stable-Only (WSO) Schedulerを用いると、事前学習終了時点でのlossは劣化するが、SFT後のdownstreamタスクの性能は高くなる
+      - [[Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning, Kazuki Yano+, arXiv'26, 2026.03]](https://github.com/AkihikoWatanabe/paper_notes/issues/4962)
+    - Diffusion Language Models において、Perplexityが事前学習では低かったものがSFT後のDownstreamTaskにおいて他のモデルを上回る現象
+      - [[Scaling Beyond Masked Diffusion Language Models, Subham Sekhar Sahoo+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4604)
+    - Pretraining Weight Decay を大きくするとPerplexityは悪化するが、SFTを通じて最終的に得られるdownstream taskの性能のgainは増える
+      - [[Weight Decay Improves Language Model Plasticity, Tessa Han+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/4537)
   - 物理学・数学・コンピュータサイエンスにおけるScientific Discoveryに関する研究においていくつかの動きがありました（後ほど追記）。
     - First Proof
     - Gemini DeepThink
