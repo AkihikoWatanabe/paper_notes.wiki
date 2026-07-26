@@ -4,4 +4,4 @@
   - https://github.com/rucaibox/llmsurvey
 - 2024年以後はSebastian Raschka氏のGallary
   - https://sebastianraschka.com/llm-architecture-gallery/#architecture-gallery
-- 2023 -- 2024、全期間にわたっては本リポジトリのもので代表的なものを補完
+- 2023 -- 2024の間や、全期間にわたっては本リポジトリのもので代表的なものを補完
