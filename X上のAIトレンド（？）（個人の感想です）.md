@@ -2,7 +2,7 @@
 
 # News
 - 2026.07
-  - long-horizon / multi-turn なタスクにおいて OPD を適用し、密な報酬を得る研究
+  - long-horizon / multi-turn な RL において OPD を適用し、密な報酬を得る研究
     - #6133
   - Kimi K3がリリースされ Artificial Analysis IndexでOpus 4.8を上回っただけでなく、いくつかのベンチマークではFable5超えを達成しているようです。少なくともベンチマーク上の評価でOpenWeightモデルがProprietaryモデルにここまで肉薄、あるいは上回ったのは驚きであり、（おそらく初めてなので）歴史的な出来事に感じます。
     - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
