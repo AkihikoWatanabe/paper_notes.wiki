@@ -19,7 +19,7 @@
     - [[Internal Data Repetition Destroys Language Models, Jessica Chudnovsky+, arXiv'26, 2026.06]](https://github.com/AkihikoWatanabe/paper_notes/issues/5984)
     - [[Train Smarter, Not Longer: Memorization-Guided Data Reuse for Efficient LLM Training, Jingwei Zuo+, arXiv'26, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6034)
     - [[list of issues regarding DataRepetition]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3ADataRepetition)
-  - On-Policy Distillationに関する効率化、多様性、安定性の向上やマルチターンへの適用関する研究
+  - On-Policy Distillationに関する効率化、多様性、安定性の向上に関する研究
   - マルチエージェントシステムにおける、エージェント間の協働に関する研究。たとえば、協働することがバイアスによって難しいことを示す研究や、協働することを学習するような研究がある。
     - [[Multi-Agent Teams Hold Experts Back, Aneesh Pappu+, arXiv'26, 2026.02]](https://github.com/AkihikoWatanabe/paper_notes/issues/5917)
     - [[When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning, Hyeong Kyu Choi+, arXiv'25, 2025.10]](https://github.com/AkihikoWatanabe/paper_notes/issues/5997)
