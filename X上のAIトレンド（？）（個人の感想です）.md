@@ -2,6 +2,13 @@
 
 # News
 - 2026.07
+  - 動画を用いた事前学習（text-to-video generation, next latent-representation prediction等）が Vision/Robotics の基盤モデルの構築に有効
+    - #6181
+    - #6177
+    - #6188
+    - #6083
+    - #6080
+    - #6036
   - long-horizon / multi-turn な RL において OPD を適用し、密な報酬を得る研究
     - #6133
   - Kimi K3がリリースされ Artificial Analysis IndexでOpus 4.8を上回っただけでなく、いくつかのベンチマークではFable5超えを達成しているようです。少なくともベンチマーク上の評価でOpenWeightモデルがProprietaryモデルにここまで肉薄、あるいは上回ったのは驚きであり、（おそらく初めてなので）歴史的な出来事に感じます。
