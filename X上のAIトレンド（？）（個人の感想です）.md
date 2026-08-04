@@ -9,6 +9,7 @@
     - #6083
     - #6080
     - #6036
+    - [[Videoに基づく事前学習関連Issue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AComputerVision%20label%3APretraining%20Video)
   - long-horizon / multi-turn な RL において OPD を適用し、密な報酬を得る研究
     - #6133
   - Kimi K3がリリースされ Artificial Analysis IndexでOpus 4.8を上回っただけでなく、いくつかのベンチマークではFable5超えを達成しているようです。少なくともベンチマーク上の評価でOpenWeightモデルがProprietaryモデルにここまで肉薄、あるいは上回ったのは驚きであり、（おそらく初めてなので）歴史的な出来事に感じます。
