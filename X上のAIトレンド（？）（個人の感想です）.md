@@ -7,6 +7,14 @@
     - #6219
     - #6133
   - サイバーセキュリティ関連の話題とコードベースの脆弱性検知特化モデル
+    - #6211
+    - #6198
+    - #6189
+    - #6150
+    - #6100
+    - #6096
+    - #6084
+    - [[セキュリティと言語モデルに関するIssue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3ASecurity%20label%3ALanguageModel)
   - 動画を用いた事前学習（text-to-video generation, next latent-representation prediction等）が Vision/Robotics の基盤モデルの構築に有効
     - #6181
     - #6177
