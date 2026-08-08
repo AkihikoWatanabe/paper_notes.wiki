@@ -2,6 +2,9 @@
 
 # News
 - 2026.07
+  - RLにおけるcredit assignment
+    - #6196
+    - #6219
   - サイバーセキュリティ関連の話題とコードベースの脆弱性検知特化モデル
   - 動画を用いた事前学習（text-to-video generation, next latent-representation prediction等）が Vision/Robotics の基盤モデルの構築に有効
     - #6181
