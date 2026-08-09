@@ -2,7 +2,7 @@
 
 # News
 - 2026.07
-  - 最適化などのverifiableなタスクにおけるautoresearch (Recursive Self-Improvement (RSI) を含む) の加速
+  - 機械学習モデルや推論スタック最適化などのverifiableなタスクにおけるautoresearch (Recursive Self-Improvement (RSI) を含む) の加速
     - #6241
     - #6215
     - #6209
