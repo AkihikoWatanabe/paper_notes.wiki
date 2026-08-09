@@ -2,6 +2,14 @@
 
 # News
 - 2026.07
+  - 最適化などのverifiableなタスクにおけるautoresearch (Recursive Self-Improvement; RSI) の加速
+    - #6241
+    - #6215
+    - #6209
+    - #6046
+    - #4887
+    - #4861
+    - [[autoresearch, Scientific Discovery関連Issue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3Aautoresearch%2CScientificDiscovery)
   - GRPOにおいて、応答全体に対する単一のスカラー報酬（Sparse Reward）では、応答が正解/不正解であった場合に、トークンすべてに一律で正解/不正解の学習シグナルが供給されます。しかし、応答が長い場合や long horizon の設定の場合、trajectoryを部分的に見ると良かった/悪かった行動があり、それらに対して応答全体の単一スカラー報酬に基づいたシグナルを供給すると、悪かった行動が増強・良かった行動が抑制され、結果的に学習が不安定になります。このようなgapを解決するために、turnやトークンなどのより細かい単位で学習シグナルを供給するか（Credit Assignment）に関する研究が増えていきました。
     - #6196
     - #6219
