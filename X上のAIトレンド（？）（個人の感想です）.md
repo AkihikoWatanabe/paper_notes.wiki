@@ -9,6 +9,8 @@
     - #5873
   - Self-improving Agent Harness
     - #6262
+    - #6322
+    ...
   - Qwen3.8-Maxが、Vision Language Modelの様々なベンチマークにおいて、Fable5, GPT-5.6-Solを上回るスコアを公表しました。中国系のモデルでアメリカのFrontier Model群と比較して幅広いベンチマークでSoTAに立つのは初めてな気がします。
     - [[Qwen3.8-Max: A New Bar for Coding and Cowork, Qwen Team, 2026.08]](https://github.com/AkihikoWatanabe/paper_notes/issues/6257)
 - 2026.07
