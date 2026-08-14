@@ -8,6 +8,8 @@
     - #6215
     - #5873
   - Self-improving Agent Harness
+    - #6337
+      - DeepseekHarnessは直接self-improvingを謳っていませんが、pluggableなハーネスなので、おそらくすぐにself-improvingさせました、といった話が出てくると思われます。
     - #6262
     - #6282
     - #6230
