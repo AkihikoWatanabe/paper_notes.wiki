@@ -2,6 +2,7 @@
 
 # News
 - 2026.08
+  - 現在のLLMにおいて、人間のような創造性を発揮できないことが欠点として様々な研究で指摘されています。
   - Embodied AIの基盤モデルにおいて、one-shotで新たなタスクをIn-Context Learning可能な事例が出てきたようです。
     - #6390
   - 2026.05に続き、loop構造を持つtransformerアーキテクチャ/latent reasoningに関する研究が多く出版れています。
