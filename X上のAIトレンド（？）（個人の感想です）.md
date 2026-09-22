@@ -6,6 +6,7 @@
     - [decider-2b, Mapika, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6602)
     - [Needle 3 Automation Foundation Model For Tiny Devices, Cactus, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6596)
     - [Introducing System One Models & Jev, TypeSafe AI, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6578)
+    - これらモデルはSystemOneModelタグで管理します。[検索結果はこちら。](https://github.com/AkihikoWatanabe/paper_notes/issues?q=state%3Aopen%20label%3ASystemOneModel)
 - 2026.08
   - 現在のLLMにおいて、人間のような創造性を発揮できないことが欠点として様々な研究で指摘されています。RSIの分野では今後解決すべき課題となるでしょう。
   - Embodied AIの基盤モデルにおいて、one-shotで新たなタスクをIn-Context Learning可能な事例が出てきたようです。
