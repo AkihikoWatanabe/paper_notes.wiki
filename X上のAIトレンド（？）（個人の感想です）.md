@@ -3,63 +3,63 @@
 # News
 - 2026.09
   - チャットは生成できない代わりに、軽量で安価、高速なモデルでcontextを与えることで、contextに基づいて構造化出力や関数呼び出しを実施することに特化したAPIやモデルが話題となっています。人間の思考モードでいうところの、System 1 に相当するモデルと説明で比喩されています。BERTをFinetuningし特定タスクに特化したモデルが同じような謳い方をしているので注意。zero-shotで汎用的に利用できる点が差別化の点では重要と考えられる。
-    - #6602
-    - #6596
-    - #6578
+    - [decider-2b, Mapika, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6602)
+    - [Needle 3 Automation Foundation Model For Tiny Devices, Cactus, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6596)
+    - [Introducing System One Models & Jev, TypeSafe AI, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6578)
 - 2026.08
   - 現在のLLMにおいて、人間のような創造性を発揮できないことが欠点として様々な研究で指摘されています。RSIの分野では今後解決すべき課題となるでしょう。
   - Embodied AIの基盤モデルにおいて、one-shotで新たなタスクをIn-Context Learning可能な事例が出てきたようです。
-    - #6390
-    - #6442
+    - [GEN-1.5: Embodied Foundation Models are One-Shot Learners, Generalist, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6390)
+    - [Introducing S1: In-Context Learning for Robotics, Skild AI, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6442)
   - 2026.05に続き、loop構造を持つtransformerアーキテクチャ/latent reasoningに関する研究が多く出版れています。
   - RSIの枠組みで学習データを合成し性能改善
-    - #6295
-    - #6215
-    - #5873
+    - [Recursive Synthesis for Long-Horizon Terminal Tasks, Zhongzhi Li+, arXiv'26, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6295)
+    - [RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement, Fanqing Meng+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6215)
+    - [Autodata: An agentic data scientist to create high quality synthetic data, Ilia Kulikov+, arXiv'26, 2026.06](https://github.com/AkihikoWatanabe/paper_notes/issues/5873)
   - Self-improving Agent Harness
-    - #6337
+    - [DeepSeek Harness, Deepseek AI, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6337)
       - DeepseekHarnessは直接self-improvingを謳っていませんが、pluggableなハーネスなので、おそらくすぐにself-improvingさせました、といった話が出てくると思われます。
-    - #6262
-    - #6282
-    - #6230
-    - #6322
-    - #6065
-    - #5059
-    - #2012
+    - [Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories, Shuai Shao+, arXiv'26, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6262)
+    - [Prime Agent: A self-improving RLM agent, Prime Intellect, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6282)
+    - [Living-Harness Is an Interactive-Agent Evolver, Yuetian Du+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6230)
+    - [Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution, Anton Razzhigaev+, arXiv'26, 2026.08](https://github.com/AkihikoWatanabe/paper_notes/issues/6322)
+    - [Rethinking the Evaluation of Harness Evolution for Agents, Yike Wang+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6065)
+    - [Meta-Harness: End-to-End Optimization of Model Harnesses, Yoonho Lee+, arXiv'26, 2026.03](https://github.com/AkihikoWatanabe/paper_notes/issues/5059)
+    - [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents, Jenny Zhang+, ICLR'26, 2025.05](https://github.com/AkihikoWatanabe/paper_notes/issues/2012)
   - Qwen3.8-Maxが、Vision Language Modelの様々なベンチマークにおいて、Fable5, GPT-5.6-Solを上回るスコアを公表しました。中国系のモデルでアメリカのFrontier Model群と比較して幅広いベンチマークでSoTAに立つのは初めてな気がします。
     - [[Qwen3.8-Max: A New Bar for Coding and Cowork, Qwen Team, 2026.08]](https://github.com/AkihikoWatanabe/paper_notes/issues/6257)
 - 2026.07
   - 機械学習モデルや推論スタック最適化などのverifiableなタスクにおけるautoresearch (Recursive Self-Improvement (RSI) を含む) の加速
-    - #6241
-    - #6215
-    - #6209
-    - #6046
-    - #4887
-    - #4861
+    - [Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering, Junlin Yang+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6241)
+    - [RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement, Fanqing Meng+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6215)
+    - [AREX: Towards a Recursively Self-Improving Agent for Deep Research, Shuqi Lu+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6209)
+    - [AIDE²: The First Evidence of Recursive Self-Improvement, Waco Team, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6046)
+    - [PostTrainBench: Can LLM Agents Automate LLM Post-Training?, Ben Rank+, arXiv'26, 2026.03](https://github.com/AkihikoWatanabe/paper_notes/issues/4887)
+    - [autoresearch, karpathy, 2026.03](https://github.com/AkihikoWatanabe/paper_notes/issues/4861)
     - [[autoresearch, Scientific Discovery関連Issue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3Aautoresearch%2CScientificDiscovery)
   - GRPOにおいて、応答全体に対する単一のスカラー報酬（Sparse Reward）では、応答が正解/不正解であった場合に、トークンすべてに一律で正解/不正解の学習シグナルが供給されます。しかし、応答が長い場合や long horizon の設定の場合、trajectoryを部分的に見ると良かった/悪かった行動があり、それらに対して応答全体の単一スカラー報酬に基づいたシグナルを供給すると、悪かった行動が増強・良かった行動が抑制され、結果的に学習が不安定になります。このようなgapを解決するために、turnやトークンなどのより細かい単位で学習シグナルを供給するか（Credit Assignment）に関する研究が増えていきました。
-    - #6196
-    - #6219
-    - #6133
+    - [credit-assignment-is-all-you-need, haotian, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6196)
+    - [CoRT: Counterfactual Replay for Token-Level Rubric-Guided Policy Optimization, Bo-Wen Zhang+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6219)
+    - [TRACE: Turn-level Reward Assignment via Credit Estimation for Long-Horizon Agents, Leitian Tao+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6133)
   - サイバーセキュリティ関連の話題とコードベースの脆弱性検知特化モデル
-    - #6211
-    - #6198
-    - #6189
-    - #6150
-    - #6100
-    - #6096
-    - #6084
+    - [Codex Security, OpenAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6211)
+    - [MAI-Cyber-1-Flash, MAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6198)
+    - [Introducing Antares: Highly Efficient Open Weight AI Models for Vulnerability Localization, Cisco Blogs, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6189)
+    - [長時間稼働モデル時代の安全性とアラインメント, OpenAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6150)
+    - [OpenAI and Hugging Face partner to address security incident during model evaluation, OpenAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6100)
+    - [GPT‑Red: Unlocking Self-Improvement for Robustness, OpenAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6096)
+    - [SingGuard-NSFA, inclusionAI, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6084)
     - [[セキュリティと言語モデルに関するIssue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3ASecurity%20label%3ALanguageModel)
   - 動画を用いた事前学習（text-to-video generation, next latent-representation prediction等）が Vision/Robotics の基盤モデルの構築に有効
-    - #6181
-    - #6177
-    - #6188
-    - #6083
-    - #6080
-    - #6036
+    - [Scaling Video Pretraining with Imagination Models, induction labs, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6181)
+    - [Introducing FLUX-mimic: Scaling Video-Action Models for General Purpose Dexterity, mimic robotics, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6177)
+    - [Motif-3-Beta, Motif-Technologies, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6188)
+    - [Video Generation Models are General-Purpose Vision Learners, Letian Wang+, ECCV'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6083)
+    - [Scalable Visual Pretraining for Language Intelligence, Yiming Zhang+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6080)
+    - [Vision Pretraining for Dense Spatial Perception, Zelin Fu+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6036)
     - [[Videoに基づく事前学習関連Issue検索結果]](https://github.com/AkihikoWatanabe/paper_notes/issues?q=is%3Aissue%20state%3Aopen%20label%3AComputerVision%20label%3APretraining%20Video)
   - long-horizon / multi-turn な RL において OPD を適用し、密な報酬を得る研究
-    - #6133
+    - [TRACE: Turn-level Reward Assignment via Credit Estimation for Long-Horizon Agents, Leitian Tao+, arXiv'26, 2026.07](https://github.com/AkihikoWatanabe/paper_notes/issues/6133)
   - Kimi K3がリリースされ Artificial Analysis IndexでOpus 4.8を上回っただけでなく、いくつかのベンチマークではFable5超えを達成しているようです。少なくともベンチマーク上の評価でOpenWeightモデルがProprietaryモデルにここまで肉薄、あるいは上回ったのは驚きであり、（おそらく初めてなので）歴史的な出来事に感じます。
     - [[Kimi K3: Open Frontier Intelligence, Moonshot AI, 2026.07]](https://github.com/AkihikoWatanabe/paper_notes/issues/6057)
   - On-Policy Self-Distillationによって、推論能力が劣化したり、OODに対する汎化性能の低下、破壊的忘却を誘発するなど、様々な限界に関する研究
