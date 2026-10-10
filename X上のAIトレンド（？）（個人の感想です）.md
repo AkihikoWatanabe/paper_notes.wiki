@@ -2,6 +2,8 @@
 
 # News
 - 2026.10
+  - 固定されたContextをappendしていく現在の方式ではなく、Contextを編集可能なファイルに保持し、LLM自身に管理させるcontext-as-a-fileが提案され、既存のContext Engineering手法に対してzero-shotでより高い性能を示すことが報告されています。興味深い方向性に見えます。
+    - #6679
   - AI Agentやハーネスにおいて、どのような推論に計算コストを費やすかを制御することで、test-time scalingの効率を改善する研究が増えてきました。
     - #6784
     - #6753
