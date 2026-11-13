@@ -21,7 +21,7 @@
     - #6667
     - #6611
 - 2026.09
-  - チャットは生成できない代わりに、軽量で安価、高速なモデルでcontextを与えることで、contextに基づいて構造化出力や関数呼び出しを実施することに特化したAPIやモデルが話題となっています。人間の思考モードでいうところの、System 1 に相当するモデルと説明で比喩されています。BERTをFinetuningし特定タスクに特化したモデルが同じような謳い方をしているので注意。zero-shotで汎用的に利用できる点が差別化の点では重要と考えられる。
+  - チャットは生成できない代わりに、軽量で安価、高速なモデルでcontextを与えることで、contextに基づいて構造化出力や関数呼び出しを実施することに特化したAPIやモデル（Jev-like Models, Decisions API, SystemOne Models）が話題となっています。人間の思考モードでいうところの、System 1 に相当するモデルと説明で比喩されています。BERTをFinetuningし特定タスクに特化したモデルが同じような謳い方をしているので注意。zero-shotで汎用的に利用できる点が差別化の点では重要と考えられる。
     - [Jev Reproductions Tracker, multimodalart, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6608)
     - [decider-2b, Mapika, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6602)
     - [Needle 3 Automation Foundation Model For Tiny Devices, Cactus, 2026.09](https://github.com/AkihikoWatanabe/paper_notes/issues/6596)
