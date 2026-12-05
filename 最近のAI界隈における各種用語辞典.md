@@ -1,5 +1,8 @@
-- J-Lens, J-space
-- Sabotage
+- Interpretability
+  - J-Lens, J-space
+- AI Safety
+  - Sabotage
+  - Emergent Misalignment
 - KV Cache
 - Memory Models
   - Product Key Memory (PKM)
