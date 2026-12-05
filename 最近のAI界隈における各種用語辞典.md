@@ -12,3 +12,5 @@
   - RoPE
 - Scaling Laws
 - Lean
+- AI Agent
+  - Agent Swarms
