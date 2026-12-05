@@ -8,5 +8,7 @@
   - Product Key Memory (PKM)
   - STEM
   - Mixture-of-Experts (MoE)
+- Attention
+  - RoPE
 - Scaling Laws
 - Lean
