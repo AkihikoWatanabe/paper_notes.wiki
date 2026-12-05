@@ -11,6 +11,7 @@
 - Attention
   - RoPE
 - Scaling Laws
+- Scaling Collapse
 - Lean
 - AI Agent
   - Agent Harness / Scaffolding
