@@ -9,4 +9,4 @@
   - STEM
   - Mixture-of-Experts (MoE)
 - Scaling Laws
-- LEAN
+- Lean
