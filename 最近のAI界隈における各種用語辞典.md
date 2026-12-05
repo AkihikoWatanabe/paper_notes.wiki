@@ -2,6 +2,7 @@
 - Sabotage
 - KV Cache
 - Memory Models
-　　- Product Key Memory (PKM)
-　　- STEM
+  - Product Key Memory (PKM)
+  - STEM
+  - Mixture-of-Experts (MoE)
 - Scaling Laws
