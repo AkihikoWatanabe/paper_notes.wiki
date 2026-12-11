@@ -18,3 +18,5 @@
 - AI Agent
   - Agent Harness / Scaffolding
   - Agent Swarms
+- Pretraining
+  - Data Laundering
