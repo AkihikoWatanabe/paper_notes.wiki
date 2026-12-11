@@ -10,6 +10,7 @@
   - STEM
   - Mixture-of-Experts (MoE)
 - Attention
+- Positional Encoding
   - RoPE
 - Scaling Laws
 - Scaling Collapse
