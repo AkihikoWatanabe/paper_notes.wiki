@@ -3,6 +3,7 @@
 - AI Safety
   - Sabotage
   - Emergent Misalignment
+  - gradual disempowerment
 - KV Cache
 - Memory Models
   - Product Key Memory (PKM)
